@@ -251,8 +251,9 @@ def render_deep_dive(health):
         )
         st.dataframe(shown.iloc[::-1], hide_index=True, use_container_width=True)
         st.caption(
-            "A cycle is one pass through the five sessions: a repeated session or a "
-            "complete cycle starts the next one. Numbers follow the training notes."
+            "A cycle is one pass through the program's sessions (five in v2, four in v3 from "
+            "Dec 2026): a repeated session, a complete cycle or a program change starts the next "
+            "one. Numbers follow the training notes."
         )
 
     with tab_muscles:

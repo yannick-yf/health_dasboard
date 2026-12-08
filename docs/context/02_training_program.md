@@ -5,6 +5,134 @@ with a ToTheLimitGym (TTL) layout and one layout for every other venue (Basic Fi
 Other). For current progression targets, see `00_START_HERE.md` — this file is the stable program
 reference.
 
+## Program v3 (4 sessions) — ALL FOUR SESSIONS VALIDATED Dec 8 2026, built in tracker v2.5 (Dec 8)
+
+Saved at Yannick's request ("I like it, we can change some stuff later"). It re-weights the current
+program toward shoulders and arms. Tracker v2.5 (built Dec 8) makes v3 the default program; the
+five-session program below stays selectable as "v2 · Upper/Lower". First v3 session: Wed Dec 9.
+
+- **Week (Yannick, Dec 8):** **Upper A → Lower B → Upper B → rest → Upper C → rest → rest**
+  (e.g. Mon/Tue/Wed, Fri). Replaces the Dec 6 order A → B → Lower B → C. Lateral raises land
+  every ~2 days (A, B, C); a rest day sits between the two arm days (B, C). Days still flex to life;
+  the rotation order is what matters. **Lower A is removed.**
+- **Rest: 2:00 max** on compounds, 1:30 on isolation (his call; benefit of longer rest flattens
+  ~90 s). Supersets optional only: Basic Fit/TTL layouts make them impractical.
+- **Why:** Oct 5–Nov 8 hard sets/week were side delts 4.2, rear delts 2.2, biceps 7.4, triceps 6.6
+  versus chest 13.4 and back 16.4; the end-of-session delt slots in Upper A/C were never done
+  (0 face-pull/shrug sets, 3 lateral sets on Upper A in 5 weeks).
+- **Lateral raises on cable** everywhere (replaces the Flame Sport machine: better mind-muscle feel,
+  used on the Nov–Dec trip). New load baseline.
+- **Traps are a goal too (added Dec 6):** shrugs, arms ~30° out, 1-2 s pause at the top; upper
+  traps barely grow without direct work, and the RDL leaves with Lower A. Mid traps get the wide
+  row / T-bar. **Dec 8: shrugs once a week, 4 sets in Lower B** (Yannick didn't want shrugs the day
+  after Lower B, and at equal weekly sets 1 vs 2 sessions grows about the same). The second trap
+  exercise is a **cable upright row in Upper C** (his wish: not shrugs again; Upper C is the only
+  session not next to Lower B in the Dec 8 week order).
+- Session-by-session validation (Dec 6-8): Upper A ✅ → Lower B ✅ → Upper B ✅ → Upper C ✅ (all
+  Dec 8 except Upper A, Dec 6). Set counts may still be adjusted by feel once he trains it.
+- **App (Yannick, Dec 8): keep the five former sessions in the app; the four v3 sessions get new
+  names alongside them.** Nothing old is deleted.
+
+Draft sessions (TTL):
+- **Upper A — chest/back (19 sets) — VALIDATED by Yannick, Dec 6:** wide-grip pulldown 3×8-10
+  (RIR 1-2, 2:00) → weighted dips 3×8-10 (RIR 2, 2:00; superset with the pulldown when the setup
+  allows) → upper-back row 3×10-12 (RIR 1-2, 2:00): **TTL = chest-supported T-bar row, widest
+  handles, elbows ~60-90° out** (`tbarRow`), **Basic Fit/elsewhere = wide-grip cable row**
+  (`wideRow`) → barbell bench 3×5-8 (RIR 1-2, 2:00) → cable lateral raise 3×12-15 (RIR 1, 1:30) →
+  single-arm pulldown 2×10 (RIR 1-2, 1:30; same cable station as the laterals, can alternate on a
+  dual pulley) → pec fly 2×10-12 (RIR 1, 1:30). Short day: drop the pec fly, never the laterals.
+  Removed: close-grip row (stalled at TTL: best e1RM Oct 5, 4 sessions below it; lats already get
+  two pulldowns; kept as the swap-in when a back lift stalls), shrug + face pulls (traps → shrugs
+  elsewhere; rear delts → B and C). Wide elbows shift the row to upper/mid traps + rear delts,
+  tucked elbows to lats (Vasconcelos 2023, EMG). Upper C at TTL then needs a lat-focused row instead
+  of a second T-bar (e.g. Iso-Lateral Row). **Settled Dec 8 by Yannick: the Iso-Lateral Row stays
+  as before (overhand, elbows wide)**, same history, goal = beat 45 kg.
+- **Upper B — shoulders/arms (24 sets, ~55 min) — VALIDATED by Yannick, Dec 8 (his choices):**
+  **Smith machine seated shoulder press** 3×8-12 (RIR 1, 2:00; his pick from the trip, new
+  baseline, logged as plates only, bar not counted, one setup per gym; **HS shoulder press = TTL
+  alternative, one or the other**, not a second press) → cable lateral raise 5×12-15 (RIR 1, 1:30)
+  → rear-delt machine 4×12-15 (RIR 1, 1:30; start ~54 kg) → **superset incline DB curl 3×10 + rope
+  pushdown 3×10-12** (RIR 1-2, 1:30 after each pair; what he already did on the trip and at TTL) →
+  HS triceps extension 3×8-12 (RIR 1-2, 1:30) → preacher curl 3×10 (RIR 1-2, 1:30). Basic Fit:
+  Smith there, rear-delt cable fly, overhead cable triceps instead of HS triceps, preacher machine.
+  Short day: superset HS triceps + preacher rather than dropping the preacher. Removed: standing
+  OHP (stuck at 40 kg since Sep 30, RIR 0; stays the swap-in and the home press), reverse curl
+  (not done since Oct 14), shrug (Lower B only).
+- **Lower B — legs + traps (21 sets, ~57 min) — VALIDATED by Yannick, Dec 8 (his order):**
+  hack squat 4×8-12 (RIR 1-2, 2:00; was 2:30) → seated leg curl 4×10-12 (RIR 1, 1:30; only
+  hamstring work now that the RDL left with Lower A) → leg extension 3×10-15 (RIR 0-1, 1:30) →
+  Bulgarian split squat 3×8-12/leg (RIR 2, 2:00 after both legs; sciatic rule below: 1 DB by
+  default, 2 DB only without nerve sensation, log the total) → barbell shrug 4×10-15 (RIR 1, 1:30;
+  arms ~30° out, 1-2 s pause, straps OK) → ab bench crunch 3×10-15 (RIR 1, 1:00). **Optional (added
+  Dec 8), right after the Bulgarian: DB stiff-leg deadlift (RDL style: soft knees, hips back, DBs
+  to mid-shin, flat back) 3×8-12, RIR 2, 2:00** — hamstrings 4 → 7 sets/week when done; stop at any
+  radiating/nerve sensation; straps; kg per DB, new setup next to the barbell RDL history. With it:
+  24 sets, ~64 min. Short day: drop abs first, then the deadlift, keep the shrugs. Basic Fit: same
+  order and sets, Bulgarian/shrug with barbell or DBs, weighted jackknife ×3 for abs. Removed:
+  jackknife at TTL, slow leg raise. Bulgarian after hack + leg extension = lower loads than its
+  Lower A history (new baseline, 1 DB fits that).
+- **Upper C — chest/back piece + shoulders/traps/arms (29 sets, ~64 min) — VALIDATED by Yannick,
+  Dec 8:** Iso-Lateral Row (HS) **as before: overhand, elbows wide, same history, beat 45 kg**
+  (Yannick, Dec 8: not the neutral/tucked variant proposed) 3×10-12 (RIR 1-2, 2:00) → incline DB press 3×8-10 (RIR 1-2, 2:00) → cable lateral
+  raise 3×12-15 (RIR 1, 1:30) → face pull 3×12-15 (RIR 1, 1:30; rear delts + mid traps) → **cable
+  upright row, wide grip** (rope or wide bar, to lower chest, elbows no higher than shoulders; swap
+  to cable Y-raise if the front of the shoulder pinches) 3×10-15 (RIR 1, 1:30) → **superset incline
+  DB curl 4×10 + overhead cable triceps extension (rope) 4×10-12** (RIR 1-2, 1:30 after each pair;
+  he wants to check his overhead technique) → **hammer curl** 3×10-12 (RIR 1, 1:30) → **DB wrist
+  curl** 3×12-20 (RIR 1, 1:00). Laterals, face pull and upright row share one cable station.
+  **First 2 weeks: arm exercises at 2 sets** (23 sets, ~53 min). Hammer + wrist curl can be
+  supersetted (~61 min). Basic Fit: wide-grip cable row instead of the Iso row,
+  face-pull cable, same arm block. Removed vs the old Upper C: Iso-Lateral Front Lat Pulldown, DB
+  fly, cable pullover (swap-in), T-bar and pec fly (moved to Upper A); preacher stays in Upper B.
+
+Weekly hard sets (Dec 8 final; direct / with half credit for helper sets, Pelland 2024 counting) vs
+Oct 5–Nov 8 actual: side delts 11 / ~14 (was 4.2) · rear delts 7 / ~10 (2.2) · traps 7 / ~10 (0) ·
+biceps + brachialis 13 / ~18.5 (7.4) · triceps 10 / ~16 (6.6) · forearms wrist curl 3 + hammer 3 ·
+chest 11 (13.4) · back 11 / ~13 (16.4) · front delts 3 / ~7.5 · quads 10 (8.4) · hamstrings 4, 7
+with the optional deadlift (4.8) · abs 3 (4.4) · calves 0 (his choice). Targets: ~10-20/week grows
+(Schoenfeld 2017, Baz-Valle 2022), priority muscles 12-20, ~⅓ maintains. Priority muscles start at
+the low end on purpose (newborn sleep, deficit until Christmas): add sets when progress stalls
+(e.g. a 4th lateral set in A and C). ~93-96 sets/week; sessions ~55-64 min.
+
+**Built Dec 8 (tracker v2.5, not deployed until Yannick pushes):** Program picker ("v3 · Shoulder
+focus" default, "v2 · Upper/Lower" keeps the five old sessions untouched) + Workout picker. The
+four v3 sessions have their own ids (`v3-upper-a` …) and export as "Upper A v3", "Lower B v3",
+"Upper B v3", "Upper C v3". **Next up:** the app opens on the session after the last saved v3
+workout (shown as "- next up" in the picker); any manual pick (program, workout or venue) wins
+until the next save, and it never jumps while a workout has entries. **Arm ramp:** the first 2
+saved Upper C v3 workouts show 2 sets for incline curl, overhead rope, hammer and wrist curl; from
+the 3rd, 4/4/3/3 automatically. Rest timers ≤ 2:00. Dashboard (`training_metrics.py`): cycles are
+program-aware (v2 = 5 sessions, v3 = 4; a program change starts a new cycle), upright row → Traps.
+No planned cycles (Dec 6): v3 runs open-ended and changes on data-detected stalls (rule in
+`00_START_HERE.md`).
+
+Keeping past weights/reps in the app (checked Dec 6 in `yf-tracker/index.html`): history is stored
+per equipment setup, picked per gym + exercise key (`historyFor`, `selectedEquipment`), never per
+session. An exercise keeps its history when it moves to another session, as long as v3 reuses its
+existing key (`pulldown`, `bench`, `closeRow`, `dips`, `singlePull`, `pecFly`, `rearDelt`,
+`inclineCurl`, `rope`, `preacher`, `hsTriceps`, `overhead`, `hack`, `extension`, `seatedCurl`,
+`lyingCurl`, `splitSquat`, `tbarRow`, `inclinePress`, `facePull`, `shoulderPress`, `ohp`). The
+exported exercise name also comes from key + equipment, so `training_log.csv` stays continuous.
+- **Superseded Dec 8 by Yannick:** the five former sessions stay in the app (picker included);
+  the four v3 sessions are added under new ids and names. Reused exercise keys still share history
+  across old and new sessions. New exercises/setups for v3: Smith press, cable upright row, DB
+  wrist curl, DB stiff-leg deadlift (under `rdl`, kg per DB), overhead rope at TTL, face pull at
+  TTL; `hammer` (dropped in Oct) comes back with its history. **As built:** new keys `cableLateral`
+  (TTL/BF setups, export "Élévations latérales poulie"), `smithPress` ("Smith shoulder press"),
+  `uprightRow` ("Upright row poulie"), `wristCurl` ("Wrist curl haltères"), `stiffLeg` (own key,
+  kg per DB, "Soulevé de terre jambes tendues haltères"); dumbbell and Flame lateral history
+  untouched. Iso-Lateral Row reuses `isoRow` (same history).
+- Cable laterals: add cable setups (TTL, Basic Fit) under the `lateral` key, with their own history
+  and their own exported name. Today every non-Flame lateral exports as "Élévations latérales",
+  the same name as the dumbbell laterals, so the CSV would mix cable and dumbbell loads and fake
+  PRs or stalls. Flame Sport history stays visible as "other equipment". Check how the trip's
+  cable sets were logged when merging the trip export.
+- Smith shoulder press (Dec 8): new exercise key with one setup per gym (TTL, Basic Fit), logged
+  as plates only (bar not counted, Smith bars differ). `shoulderPress` (HS at TTL) becomes its
+  alternative in `alternatives`; `ohp` stays available as the swap-in and for home.
+- `training_metrics.py`: done Dec 8 without a start date: the program comes from the session name
+  (" v3" suffix), so old weeks keep the 5-session rotation.
+
 ## The five sessions (current composition — ground truth is always `data/training_log.csv`)
 
 Since app v2 the prescription is built into the app code (`baseConfiguration` in
@@ -16,7 +144,8 @@ trusting this doc blindly — it can drift.
 
 - **Upper A** (chest/back heavy, all venues): wide-grip pulldown 3×8-10 → close-grip row 3×10 →
   barbell bench 4×5-8 → unilateral pulldown 3×10 → weighted dips 3×8-10 → superset shrug +
-  lateral raises 3×12-15 → face pulls 3×12-15.
+  lateral raises 3×12-15 → face pulls 3×12-15. **TTL only: optional chest-supported T-bar row
+  3×10-12 (RIR 1-2, rest 2:00) after the close-grip row** (added in tracker v2.4, Nov 3; see Upper C).
 - **Lower A** (quad/ham + abs): TTL: belt squat 4×8-12 → RDL 4×8 → Glute Drive (HS) 3×8-12 →
   lying leg curl 3×10-12 → TTL abs. Elsewhere: back squat 4×5-8 → Bulgarian split squat 4×10/leg
   (2-DB now tolerated, see sciatic note below) → RDL 4×8 → abs (jackknife, Russian twist, leg
@@ -33,9 +162,14 @@ trusting this doc blindly — it can drift.
   then pullover; order may change with machine availability.
   - Back, TTL: HS Iso-Lateral Row 4×10-12 (overhand, elbows wide, 1-second squeeze, rest 2:00) →
     HS Iso-Lateral Front Lat Pulldown 3×8-10, plus an **optional chest-supported T-bar row** 3×10-12 after
-    the Iso-Lateral Row (added in tracker v2.3, Oct 26; plates loaded, logged as total plates; earlier
-    bent-row sets on Oct 9 and Oct 26 are only in the notes). Back, elsewhere: wide-grip pulldown 4×8-10 →
-    wide-grip row 3×10.
+    the Iso-Lateral Row (added in tracker v2.3, Oct 26; plates loaded, logged as total plates).
+    **Yannick likes it and intends to do it more and more** (his view: one of the best exercises for the
+    traps and upper back; chest support removes lower-back fatigue). History in the CSV as
+    `T-bar row (optionnel)`: Oct 9 15×12 (RIR not noted), Oct 26 20×12 and 20×13 (RIR 2), Nov 2 20×12 /
+    22.5×12 / 25×10; one more set at 15 kg on Oct 30 (Upper A) exists only in that session's note (reps
+    not recorded). Also optional on TTL Upper A since tracker v2.4 (Nov 3); same exercise and gear,
+    so "last time" carries across both sessions.
+    Back, elsewhere: wide-grip pulldown 4×8-10 → wide-grip row 3×10.
   - All venues: incline DB press 3×8-10 → DB flye 2×10-12 + pec fly machine 2×10-12 (4 DB flye
     sets where there is no machine, e.g. hotels) → cable pullover 3×10-12 (pullover machine tried
     and rejected) → superset face pulls + lateral raises 3×12-15 (kept in the program even though

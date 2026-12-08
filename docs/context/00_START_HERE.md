@@ -1,6 +1,7 @@
 # START HERE — Live State
 
-**Last updated: Oct 28 2026.**
+**Last updated: Dec 6 2026.** (Trip Nov 16–Dec 5 done; its daily data and sessions are NOT entered yet —
+next long session: data update + imputation of missing variables.)
 This file is a living snapshot — edit it in place as things change. Don't let it grow into a log;
 that's what `07_recent_session_log.md` is for.
 
@@ -26,9 +27,19 @@ constraint is permanent context — see `04_profile_goals_and_style.md`).
   Working number 13%; goal (4 abs visible in normal light) ≈ 12%, ~0.7 kg of fat away. Add a neck
   measurement to run US Navy again; compare monthly photos in the same light.
 
-## Nutrition — WADP deficit: currently **200** (temporary, Oct 22–Nov 7; was 100 from Oct 9)
+## Nutrition — WADP deficit: currently **200** (temporary, Oct 22–Nov 7, possibly extended: see Nov 4 schedule update; was 100 from Oct 9)
 
 Full protocol in `01_nutrition_wadp.md`. Quick state:
+- **Dec 6 decision (Yannick): very conservative bulk, ramped in from just before / just after
+  Christmas.** The January recomp-cut is dropped. His ramp, in the WADP formula `2,000 + Move −
+  Deficit`: Deficit 100 for 1 week → Deficit 0 for 1-2 weeks (length decided on the 7-day weight
+  average, not single weigh-ins: Christmas meals spike water) → surplus 100 (intake `2,000 + Move +
+  100`) for as long as lifts keep improving and weight trends up. Judge the weight trend over 3-4
+  weeks: +100 kcal is ~0.05-0.10 kg/week, below week-to-week noise. Guards kept from the WADP bulk
+  rules: waist 14-day average must not rise in the first weeks; stop at waist +2 cm or weight +3-4
+  kg. The old B2 step (+150-200) is not planned; any step above +100 is decided together. **Weekly
+  reviews done together for the whole bulk.** Trigger (waist 14-day average ≤ 80 cm) was met in
+  November (79.0-79.5); re-check once the trip data (Nov 16–Dec 5) is entered.
 - **Oct 9 decision (Yannick): Deficit 200 → 100.** He has been deliberately targeting 100 since
   coming back from Budapest (Oct 5–8 completed deficits averaged 109). Rationale: 200 has run
   since Sep 13/14; he still wants belly fat to keep coming off but now wants to give muscle gain
@@ -90,6 +101,19 @@ Full protocol in `01_nutrition_wadp.md`. Quick state:
 ## Training — YF-UL5 in tracker app v2 (venue-aware, since Oct 9)
 
 Full program in `02_training_program.md`. Quick state:
+- **Program v3 (4 sessions), all four validated Dec 8, built in tracker v2.5 Dec 8** (default
+  program; v2's five sessions stay selectable; first v3 session Wed Dec 9 = Upper A): week = Upper A
+  → Lower B → Upper B → rest → Upper C → rest → rest (Yannick, Dec 8), Lower A removed, cable
+  lateral raises 3×/week, more delt/arm sets, rest capped at 2:00. Full text in `02_training_program.md`.
+  **No planned 6-8 week cycles (Dec 6 decision):** 16 weeks without a deload kept a steady 40-55%
+  weekly PR share, so v3 runs open-ended and changes only when the data shows a stall. Stall rule:
+  an exercise's best set (e1RM) doesn't improve for 3 exposures in a row at the same gym (ignore v3
+  weeks 1-4, new baselines inflate PRs). 3 exposures is a watch flag in the weekly review, not an
+  automatic action: Yannick thinks 3 weeks may be too short, so the threshold (4-5?) gets
+  calibrated on the first v3 data. Response ladder: check context (sleep, travel, illness,
+  low-intake days) → change that exercise (add a set, shift the rep range, rotate the variant) →
+  several stalls at once or weekly PR share < 30% two weeks running → one easy week (half sets,
+  same loads) → still flat after it → change the program.
 - **Oct 20 `Upper B` (TTL) merged — cycle 14, 3/5** (Lower B Oct 18, Upper C Oct 19, Upper B Oct 20):
   OHP 40×6/5/4 @1/0/0; HS shoulder press 17.5×12/11/9 (per arm, all sets at one load); Flame Sport
   2.5×12/10/10 + 0×16; rear-delt machine 54×12/11; incline curl 12.5×10/10/9/9; HS triceps
@@ -115,6 +139,144 @@ Full program in `02_training_program.md`. Quick state:
   bent row with +20 kg, 12 and 13 reps @2, only in the note); Front Lat Pulldown 35×10 ×3 (top of
   range); incline DB press 25×9/8/7; DB fly 20×10/9; pec fly machine 40×12/11; cable pullover
   50×12 ×2 (was 44×14 then 50×9). Lateral raise/face pull finisher skipped (Upper B is Oct 28).
+- **Nov 13 daily review:** Nov 12 (rest day) completed at Move 674, intake 2,600, nominal **+74** (target at 200 was
+  2,474, so 126 over; Apple −31), exactly what the Move regression predicts for a rest day (2,667). Nov 9–12
+  average nominal +236, on the 200 dial. Nov 13 morning **71.6 kg / 79.4 cm / 6h00** (short night). No new export.
+- **Nov 12 daily review:** Nov 11 (Lower B day) completed at Move 884, intake 2,585, nominal **+299** (target at 200
+  was 2,684, so 99 under; Apple +201). Nov 9–11 average nominal +289, a bit deeper than the 200 dial but under
+  the −400 cap. Nov 12 morning **71.6 kg / 79.5 cm / 8h18** (weight flat, waist +0.5 vs 79.0, within its normal
+  ±0.5 noise). Today is a rest day (target ≈ 2,000 + Move − 200, ~2,250 fixed if Move is low); no new export
+  (Lower B was already merged on Nov 11).
+- **Nov 11 `Lower B` (TTL) merged — cycle 17 at 3/5** (12 sets, backup made): hack squat back at 75 kg
+  8/8/8/5 @2/1/1/2 (29 reps, same as the Oct 27 best; e1RM 95 vs 98 only because the top set is lighter than
+  77.5×8); seated curl 73×12/11/11 (PR, e1RM 102.2); leg extension 89×10/9/8 (+2.5 kg, flat e1RM); ab bench
+  crunch 20×12/12 (2 sets), no jackknife or leg raise. Week Nov 9–15 so far: 47 hard sets, 8 PR / 3 up / 6
+  flat / 1 down; quads 7, hamstrings 3, abs 2. Remaining this cycle: Upper A (Fri Nov 13), Lower A (Sat Nov 14).
+- **Nov 11 daily review:** Nov 10 (Upper B day) completed at Move 1,145, intake 2,803, nominal **+342** (target at
+  200 was 2,945, so 142 under; Apple +260), above the 200 dial but below the −400 cap; Nov 9–10 average
+  nominal +285. Nov 11 morning **71.6 kg / 79.0 cm / 7h20**: back at the Nov 4–6 clean baseline (71.5 / 79.0)
+  a day earlier than expected, so the sugar weekend is fully unwound.
+- **Nov 10 `Upper B` (TTL) merged — cycle 17 at 2/5** (20 sets, backup made; message said "Upper C" but the file was Upper B):
+  OHP 40×5/4 @0 + 30×10 back-off (same top sets as Nov 3); shoulder press machine 20×9/8 (2 sets); Flame Sport
+  2.5×13/12/12 + 1.25×12; rear delt 56.5×12/10 (flat); incline curl **15×8 @0** (PR) then 12.5×10/9; HS
+  triceps ext 53×10/9 (up, was down on Nov 3); preacher 13.75×12 (1 set only); rope pushdown **50×10 ×3**
+  (PR, +4 kg). Reverse curl not done (also skipped Nov 3). Shoulders flat vs a week ago, arms moved. Week
+  Nov 9–15 so far: 35 hard sets, 7 PR / 3 up / 5 flat.
+- **Nov 10 daily review:** Nov 9 (Upper C day) completed at Move 1,325, intake 3,098, nominal **+227** (target at
+  200 was 3,125, so 27 under; Apple +153), right on the dial after the sugar weekend. Nov 10 morning
+  **72.0 kg / 79.5 cm / 6h19**: water unwinding (−0.4 kg, −0.3 cm vs Nov 9) but not yet back to the Nov 4–6
+  clean baseline (71.5 / 79.0); expect that by ~Nov 12. No new tracker export (Upper B planned today).
+- **Weekly review Nov 2–8 (run Nov 9), with interpolated gaps.** Nov 5–8 intake was not tracked and weight
+  was not measured Nov 5–8 (CSV values of 71.5 are carried forward); waist was measured. Estimates (kept out of
+  the CSV): weight linear Nov 4 71.5 → Nov 9 72.4; Thu Nov 5 ("ok") intake from a regression on Move over
+  Sep 14–Nov 4 (n=52: intake = 2,121 + 0.81×Move, SD 244, so intake follows Move only ~80%) = 2,902;
+  Yannick's detail: **Fri Nov 6 and Sat Nov 7 were the big sugar days, Sun Nov 8 less, Thu ok** → Fri/Sat at
+  2,000 + Move + X, Sun at 2,000 + Move + Y. Scenarios (X, Y): lower (600, 200), **central (1,000, 400)**,
+  high (1,500, 700). Observed days: Nov 2 −145, Nov 3 +389, Nov 4 +240 (nominal). Week nominal deficit per
+  day: −122 / **−265** / −450 (Apple −243 / −385 / −571); week total −853 / **−1,853** / −3,153; central
+  intake 3,079, ≈ +0.2 kg fat at most (the rest of the scale/waist change is water/glycogen). Move 814,
+  steps 9.4k, sleep 6h57 avg. Two-week nominal (Oct 26–Nov 8, central) ≈ −100 per day, near maintenance.
+  Body: MA7 weight 71.91 (interp; prev 72.04), MA7 waist 79.47 (prev 79.37); clean days Nov 4–6 waist
+  78.9 / 79.0 / 79.0 (all-time lows), then 79.5 / 80.0 after the sugar days, Nov 9 morning **72.4 kg /
+  79.8 cm / 7h** (+0.9 kg vs Nov 4, water-dominated as on Nov 3). Training: 4 sessions (Upper C, Upper B,
+  Lower B, Upper A), 61 hard sets (prior 70), 10 PR / 4 up / 6 flat / 3 down; bench 70×5 (PR, +2.5 kg),
+  dips +15×7, T-bar row 25×12; Upper A was short (11 sets: no shrug/lateral/face pull). Back 15, chest 12,
+  quads 7, hamstrings 3, abs 4, glutes 0. Nov 9 Upper C (cycle 17 at 1/5): 5 PR / 2 flat after the weekend
+  (pulldown 35×12, row 45×10/9, T-bar 27.5×10, pec fly 42.5, DB fly 20×12). Verdict: planned weekend, no
+  compensation; run the clean-day dial 100–200 (use 200) through Nov 15, maintenance from Nov 16. Rest days
+  leak (natural intake ~2,400 at Move ~350 vs target ~2,150): suggest ~2,250 as a fixed rest-day target.
+- **Schedule update (Yannick, Nov 4): he is in Thailand/Malaysia from Nov 16, not Nov 8** (Nov 8-15: he will try a
+  normal 5-session cycle at home, TTL), and **training 5 times a week may be hard from now on** (expect 3-4 sessions a week;
+  cycles will take longer than a week). The deficit end date (was ~Nov 7, "maintenance for Thailand")
+  is therefore open: proposed 100-200 by feel until ~Nov 15, then maintenance (~2,000 + Move) from
+  Nov 16, earlier if waist reaches ~78.5. Not confirmed by Yannick yet. Hotel/other gyms from Nov 16.
+  Update Nov 9: Yannick did **Upper C on Mon Nov 9** (not Lower A), so cycle 16 closed 4/5 (Lower A missing
+  for the 3rd cycle, last done Oct 23) and cycle 17 is open at 1/5. Plan from Yannick (Nov 13, replaces the Nov 9 one): Fri Nov 13 rest,
+  **Sat Nov 14 Upper A, Sun Nov 15 Lower A** (closes cycle 17 at 5/5), Mon Nov 16 travel day, then holiday
+  in Thailand/Malaysia where training may change a bit but he will still train. Weekly review Nov 15/16.
+- **Nov 4 `Lower B` (TTL) merged — cycle 16 at 3/5** (Upper A and Lower A still missing; Thailand from Nov 8).
+  **Plan (Yannick, Nov 4): Upper A Thu Nov 5, probably no Lower A this cycle (it would close 4/5, Lower A
+  missing for the third cycle: 13, 15, 16), Fri-Sun Nov 6-8 rest days.**: 14 sets. Hack squat 77.5×8/8/5/2 (up from
+  75×9/9/8 + 80×3; e1RM 98.2 vs 97.5, but sets 3-4 dropped off, so 77.5 is not yet a 3-set load);
+  seated leg curl 73×11/9/9 (PR, 98 → 99.8 e1RM); leg extension 86.5×11/10/8 (+2 kg, flat e1RM);
+  weighted jackknife 40×7/9/6 (+1 rep total vs Oct 23); ab bench crunch only **one** set (20×12; program is 4) and no leg
+  raise, confirmed by Yannick as what he did. Week so far 50 hard sets, 7 PR / 3 up / 5 flat / 3 down; quads 7,
+  hamstrings 3, abs 4. Next time at TTL: hack squat back to 75 for 3 clean sets before 77.5.
+- **Nov 4 daily review:** Nov 3 (Upper B day) completed at Move 1,008, intake 2,619, nominal **389** (target
+  at 200 was 2,808, so 189 under; Apple 308), a rebound after the Nov 2 surplus. Nov 2–3 two-day average:
+  nominal 122, Apple 36, i.e. on the 100–200 plan. Nov 4 morning **71.5 kg / 78.9 cm / 8h09**: the
+  Nov 3 water bump (72.5 / 80.5 after rice noodles, stress and 5h05) fully unwound; 71.5 is the lowest
+  weight since Jan 6 2026 (it was 70-71.5 in autumn 2025) and 78.9 the lowest waist ever recorded (waist
+  tracking started May 24 2026, 163 readings). MA7 weight 72.00 (prior
+  72.04), waist 79.47 (79.37), MA14 72.01 / 79.44. Single-day 389 is below the −400 hard cap but at the
+  top of what a day should be; do not repeat it after a poor night. Sleep row logged (wake/pee not stated).
+- **Nov 3 daily review + sessions merged (cycle 16 at 2/5):** Nov 2 (Upper C day, stressful day, rice
+  noodles estimated not weighed) completed at Move 1,185, intake 3,330 (later corrected from 3,285), nominal **−145** (target at 200
+  was 2,985, so +345 over target; Apple −235). Nov 3 morning **72.5 kg / 80.5 cm / 5h05** (+0.9 kg,
+  +1.1 cm vs Nov 2): read as carbs/sodium water plus stress and a short night, not fat (a −145 day is
+  ~0.02 kg of fat); weight is back to its Oct 19–20 level, waist 80.5 is the highest reading since
+  Oct 6. Expect it to unwind over 2–4 days; do not compensate. Nov 2 `Upper C` (TTL): row 42.5×12 /
+  45×8, pulldown 35×11/10, incline DB 25×8/8/6, DB fly 20×10 ×2, pec fly 40×12 ×2, pullover 56×10/8
+  (PR), T-bar row 20×12 / 22.5×12 / 25×10 (first full logged T-bar sets). Nov 3 `Upper B` (TTL, early
+  morning after 5h05, 20 sets, shorter than Oct 28's 26): OHP 40×5/4, shoulder press machine 20×9/8/8
+  (PR), Flame Sport 2.5×12 ×3, rear delt 56.5×12/10 (PR), incline curl 12.5×12/11/10, HS triceps ext
+  53×9 ×2 (down vs 72 e1RM), preacher 13.75×11/9, rope pushdown 46×12 ×3 (PR). Week so far: 36 hard
+  sets, 5 PR / 2 up / 4 flat / 3 down. Lower B and Lower A not done yet this cycle.
+- **Tracker v2.4 prepared (Nov 3, not pushed by me): optional T-bar row also in TTL Upper A**, after the
+  close-grip row (3×10-12, RIR 1-2, 2:00; TTL only; same gear as Upper C so "last time" is shared).
+  `sw.js` cache bumped to `yf-tracker-v14`; `node checks.cjs` passes (38 checks, T-bar check extended
+  to cover Upper A and the non-TTL/other-session negatives). Yannick commits and pushes; then reload
+  the app twice (update banner) to get it.
+- **T-bar row history added to the CSV (Nov 3, backup made):** Oct 9 15×12 (RIR blank) and Oct 26 20×12 /
+  20×13 @RIR2 were copied from the Iso-Lateral Row notes (same TTL chest-supported machine, total-plate
+  convention assumed). The Oct 30 set at 15 kg has no reps, so it stays in the note only. Counts for the
+  Oct 26 week go from 68 to 70 hard sets. Yannick wants to use the T-bar row more (traps/upper back).
+- **Weekly review Oct 26–Nov 1, run Nov 2: hold Deficit=200 to ~Nov 7.** Nominal deficit 66 (Apple −46):
+  86, 146, 171, 229, **−456** (Oct 30, intake re-estimated at 3,600 after a dinner at a friend's), 145,
+  142; excluding Oct 30 the six other days average 153, right on the 200/150 plan. Intake 2,855, Move
+  921, steps 8.6k, sleep avg 6.9 h (Oct 26 5h53, Oct 30 5h57, Oct 31 6h09). Weight MA7 72.04
+  (prior 72.27), waist MA7 79.37 (79.54), MA14 79.46 (79.56): slow decline continues; fresh readings
+  weight 71.6–72.1 and waist 79.2–79.5 (Nov 2 morning 71.6 kg / 79.4 cm / 7h45). Training: 4 sessions
+  (Upper C, Lower B, Upper B, Upper A), 68 hard sets, 6 PRs (incline curl, hack squat, pullover,
+  pulldown, triceps extension, Flame Sport lateral), 13 up/4 flat/5 down (downs mostly load
+  increases or the seated OHP sets); quads 7, hamstrings 3, glutes 0, abs 3 hard sets (legs low
+  because Lower A skipped). Plan: keep 200 through Nov 7, then maintenance in Thailand (intake ≈
+  2,000 + Move).
+- **Cycle 15 closed 4/5 (Oct 26–30): Yannick skipped Lower A (Oct 31).** Cycle 16 starts with Mon Nov 2
+  Upper C if the day goes well; tentative: Tue Lower B, Wed Upper B, Thu Upper A (depends on how the
+  week goes; the coming weeks before/around the Thailand trip may be hard for training). Weekly
+  review Oct 26–Nov 1 on Nov 2. The flat weight (72.1 for ~5 days) is explained by heavy dinners
+  out on Thu Oct 29/Fri Oct 30 (meat and potatoes). Lower A has now been the missing session in
+  cycles 13 and 15.
+- **Nov 1 daily review:** Oct 30 (Upper A day) completed at Move 1,144, intake 3,088, nominal 56 (target at
+  200 was 2,944); Oct 31 at Move 685, intake 2,540, nominal 145 (target 2,485). Oct 26–31 average
+  nominal ~139 on the 200 dial. Nov 1 morning 72.1 kg, waist 79.5, sleep 7h27 (Oct 31 night 6h09).
+  Lower A (planned Oct 31) has not been exported, so cycle 15 stays at 4/5. Weekly review of
+  Oct 26–Nov 1 planned for Nov 2; last week at home before Thailand is Nov 2–7.
+- **Oct 30 daily review:** Oct 29 (rest day, dinner at a friend's house, intake an estimate of 2,500)
+  completed at Move 729, nominal deficit 229 (target at 200 was 2,529). Oct 30 morning 72.1 kg, waist
+  79.4, sleep 5h57 (short nights this week: Oct 26 5h53, Oct 29 6h46, Oct 30 5h57).
+- **Oct 30 `Upper A` (TTL) merged — cycle 15, 4/5** (only Lower A left): pulldown 70×12/10/10; row
+  65×9 then 62.5×12/11; bench **67.5×5 ×4** (up from 65); single-arm pulldown 56×12/9 (note: one
+  extra set of a chest-supported bent row at 15 kg); dips +15×6/5/5. Finisher not logged.
+- **Oct 29 daily review:** Oct 28 completed at Move 1,253, intake 3,082, nominal deficit 171 (target at 200
+  was 3,053). Oct 26–28 average nominal deficit 134. Oct 29 morning 72.1 kg, waist 79.2 (new waist
+  low), sleep 6h46. Rest day today; cycle 15 at 3/5 (Upper A, Lower A to do).
+- **Oct 28 `Upper B` (TTL) merged — cycle 15, 3/5** (Upper C Oct 26, Lower B Oct 27, Upper B Oct 28): OHP
+  40×4 @0, 4 @1, 2 @0 (first and last set done seated); HS shoulder press 17.5×12/12/9; Flame Sport
+  lateral 2.5×13/12/11/9 (all four sets at 2.5); rear-delt machine 56.5×10/9 (+2.5 kg); incline
+  curl 12.5×12/10/10/9; HS triceps extension 53×11/8/8 (+2 kg); preacher 12.5×12/11/9; rope pushdown
+  43×13 then 46×10/9/10 (added a 2.5 kg plate — **reminder for the next Upper B: start the rope
+  pushdown at ~46**). Reverse curl not logged.
+- **Calibration approach (Oct 28, decided with Yannick):** keep WADP and the daily routine unchanged;
+  use history to calibrate the deficit setting by chat analysis on request, roughly monthly, on the
+  last ~6 weeks (precision ~±40 kcal). Gap between true maintenance (from weight trend + intake) and
+  2,000 + Move: bulk ~+450, mini-cut ~+420, WADP era ~+70–90, last 8 weeks ~+30–60, latest 6 weeks
+  +34 ± 36 (so a nominal 100 ≈ real ~135). It varies with intake level, so never reuse one global
+  number (a future bulk must be re-calibrated in its first 4–6 weeks). Yannick estimates his
+  logging error at ~1–5%; random error averages out, a consistent bias does not. He does NOT want a
+  Streamlit Calibration tab. Cut analysis May 25–Oct 25: weight −3.2 kg and waist −5.2 cm while
+  logged Apple/WADP deficits averaged −24/+37 per day (real ≈ 160).
 - **Yannick's stance (Oct 26):** will target a deficit of 100–200 (200 on normal days, 100 on poor-sleep
   or hard-training days), performance stable or progressing, physique now lean, close to last
   year's cut look; wants to add muscle later with a properly managed bulk. Poor sleep Oct 25→26.
@@ -154,11 +316,11 @@ Full program in `02_training_program.md`. Quick state:
   Clean days at intake = 2,000 + Move − 200, with 1–2 planned flexible days a week (weekly average
   ≈ −150); expected ~0.3–0.4 kg of fat and waist ~79.0–79.3. Reason: Yannick is bored of the
   deficit, wants abs (~12%) before the Thailand trip, and the 30-day data showed the waist moves
-  only when the real deficit is ≥ ~150. From Nov 8 (Thailand) plan is maintenance (~2,000 + Move,
+  only when the real deficit is ≥ ~150. From Nov 8 (Thailand; trip start moved to Nov 16 on Nov 4) plan is maintenance (~2,000 + Move,
   tracked loosely, waist-band guardrails ~78.5–80.5, weekly photo), Christmas the same, small
   recomp-cut in January. He will enter data on his Mac in Thailand; no travel mode in the Weekly
   Report. The dashboard constant `CURRENT_DEFICIT_KCAL` is set to 200 for this period.
-- **Calendar constraint and goal (Yannick, Oct 22):** he is away in Thailand from Sun Nov 8 for about
+- **Calendar constraint and goal (Yannick, Oct 22):** he is away in Thailand from Sun Nov 8 (moved to Nov 16 on Nov 4, Thailand/Malaysia) for about
   a month (training almost daily, weight tracking less accurate, waist still tracked), then
   Christmas. Goal: maintain body composition while getting stronger, stay around 12–13% body fat
   all year, and run a small recomp-cut again in January.

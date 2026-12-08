@@ -13,9 +13,12 @@ import numpy as np
 import pandas as pd
 
 SESSION_FAMILIES = ["Upper A", "Lower A", "Upper B", "Upper C", "Lower B"]
+# Program v3 (Dec 2026): four sessions, exported by the app with a " v3" suffix.
+V3_FAMILIES = ["Upper A v3", "Lower B v3", "Upper B v3", "Upper C v3"]
+PROGRAM_SESSIONS = {"v2": SESSION_FAMILIES, "v3": V3_FAMILIES}
 
-# Cycles are one pass through the five sessions. A cycle starts at the first session, when a
-# session repeats within it, or once it holds all five. These dates are the cycles Yannick's
+# Cycles are one pass through the program's sessions. A cycle starts at the first session, when a
+# session repeats within it, once it holds all of them, or when the program changes. These dates are the cycles Yannick's
 # notes started by hand (4-day trial, incomplete cycle, re-sequenced week), and these sessions
 # are TTL equipment tests inside cycle 11 that never start a cycle of their own.
 KNOWN_CYCLE_STARTS = [date(2026, 9, 14), date(2026, 9, 19), date(2026, 9, 25)]
@@ -41,6 +44,8 @@ FREE_WEIGHT_EXERCISES = {
     "Bulgarian split squat",
     "Reverse curl EZ",
     "Hammer curl",
+    "Wrist curl haltères",
+    "Soulevé de terre jambes tendues haltères",
     "Dips (lestés ou BW)",
     "Pull-ups (BW ou lestés)",
 }
@@ -108,7 +113,7 @@ MUSCLE_RULES = [
     (["leg extension"], "Quads"),
     (["squat", "hack", "bulgarian", "fente", "lunge", "presse", "leg press"], "Quads"),
     (["curl"], "Biceps"),
-    (["shrug", "trapèze", "trapeze"], "Traps"),
+    (["shrug", "trapèze", "trapeze", "upright row"], "Traps"),
     (
         [
             "couché",
@@ -148,6 +153,11 @@ CAVEATS = {
 }
 
 REQUIRED_COLUMNS = {"date", "session", "exercise", "weight", "reps", "rir", "note"}
+
+
+def program_of(family):
+    """'v3' for the four-session program from Dec 2026, else 'v2'."""
+    return "v3" if str(family).endswith(" v3") else "v2"
 
 
 def muscle_of(exercise):
@@ -201,12 +211,18 @@ def assign_cycles(sessions):
     starts = {pd.Timestamp(d) for d in KNOWN_CYCLE_STARTS}
     extras = {pd.Timestamp(d) for d in EXTRA_SESSION_DATES}
     out = sessions.copy()
-    cycle, seen, numbers, flags = 0, set(), [], []
+    cycle, seen, program, numbers, flags = 0, set(), None, [], []
     for row in out.itertuples():
-        complete = set(SESSION_FAMILIES) <= seen
+        complete = set(PROGRAM_SESSIONS[program_of(row.family)]) <= seen
         extra_day = row.dt in extras
-        if not seen or row.dt in starts or (not extra_day and (row.family in seen or complete)):
-            cycle, seen = cycle + 1, set()
+        switched = program_of(row.family) != program
+        if (
+            not seen
+            or row.dt in starts
+            or switched
+            or (not extra_day and (row.family in seen or complete))
+        ):
+            cycle, seen, program = cycle + 1, set(), program_of(row.family)
         flags.append(row.family in seen)
         seen.add(row.family)
         numbers.append(cycle)
@@ -224,7 +240,8 @@ def cycles_in_range(sessions, start, end):
     summaries = []
     for number in sorted(in_range["cycle"].unique()):
         g = cycled[cycled["cycle"] == number]
-        done = [f for f in SESSION_FAMILIES if f in set(g["family"])]
+        families = PROGRAM_SESSIONS[program_of(g["family"].iloc[0])]
+        done = [f for f in families if f in set(g["family"])]
         summaries.append(
             {
                 "number": int(number),
@@ -232,8 +249,8 @@ def cycles_in_range(sessions, start, end):
                 "end": g["dt"].max(),
                 "sessions": len(g),
                 "done": done,
-                "missing": [f for f in SESSION_FAMILIES if f not in done],
-                "complete": len(done) == len(SESSION_FAMILIES),
+                "missing": [f for f in families if f not in done],
+                "complete": len(done) == len(families),
                 "extras": int(g["extra"].sum()),
             }
         )
@@ -385,7 +402,8 @@ def weekly_training_summary(t, week_start, bodyweight=None):
 
 def describe_cycle(cycle):
     """One markdown line describing a cycle summary from `cycles_in_range`."""
-    status = "complete" if cycle["complete"] else f"{len(cycle['done'])}/5 so far"
+    planned = len(cycle["done"]) + len(cycle["missing"])
+    status = "complete" if cycle["complete"] else f"{len(cycle['done'])}/{planned} so far"
     line = (
         f"**Cycle {cycle['number']}** · {cycle['start']:%b %d}–{cycle['end']:%b %d} · "
         f"{cycle['sessions']} sessions ({status})"
@@ -407,15 +425,16 @@ def cycle_history(sessions):
     rows = []
     for number, g in cycled.groupby("cycle"):
         done = {f for f in g["family"]}
+        families = PROGRAM_SESSIONS[program_of(g["family"].iloc[0])]
         rows.append(
             {
                 "Cycle": int(number),
                 "Start": g["dt"].min(),
                 "End": g["dt"].max(),
                 "Sessions": len(g),
-                "Complete": set(SESSION_FAMILIES) <= done,
+                "Complete": set(families) <= done,
                 "Extra": int(g["extra"].sum()),
-                "Missing": ", ".join(f for f in SESSION_FAMILIES if f not in done),
+                "Missing": ", ".join(f for f in families if f not in done),
                 "Venues": ", ".join(sorted(set(g["venue"]))),
             }
         )

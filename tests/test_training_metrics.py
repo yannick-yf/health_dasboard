@@ -80,6 +80,38 @@ class CycleTests(unittest.TestCase):
         self.assertTrue(summary["complete"])
         self.assertEqual(summary["number"], 12)
 
+    def test_v3_cycles_hold_four_sessions_and_start_at_the_program_change(self):
+        s = sessions_of(
+            ("2026-12-01", "Upper A"),
+            ("2026-12-02", "Lower A"),
+            ("2026-12-09", "Upper A v3"),
+            ("2026-12-10", "Lower B v3"),
+            ("2026-12-11", "Upper B v3"),
+            ("2026-12-13", "Upper C v3"),
+            ("2026-12-14", "Upper A v3"),
+        ).assign(venue="ToTheLimitGym")
+        self.assertEqual(tm.assign_cycles(s)["cycle"].tolist(), [1, 1, 2, 2, 2, 2, 3])
+        summaries = tm.cycles_in_range(s, "2026-12-09", "2026-12-14")
+        self.assertTrue(summaries[0]["complete"])
+        self.assertEqual(summaries[1]["missing"], ["Lower B v3", "Upper B v3", "Upper C v3"])
+        self.assertIn("1/4 so far", tm.describe_cycle(summaries[1]))
+        history = tm.cycle_history(s)
+        self.assertEqual(history["Complete"].tolist(), [False, True, False])
+
+    def test_v3_exercise_names_map_to_their_muscles(self):
+        expected = {
+            "Élévations latérales poulie": "Side delts",
+            "Smith shoulder press": "Front delts",
+            "Upright row poulie": "Traps",
+            "Wrist curl haltères": "Forearms",
+            "Soulevé de terre jambes tendues haltères": "Hamstrings",
+            "Hammer curl": "Biceps",
+            "Overhead triceps": "Triceps",
+            "Face pulls": "Rear delts",
+        }
+        for name, muscle in expected.items():
+            self.assertEqual(tm.muscle_of(name), muscle, name)
+
 
 class ProgressionTests(unittest.TestCase):
     def test_free_weights_compare_across_venues_but_machines_do_not(self):
@@ -224,10 +256,12 @@ class VolumeTests(unittest.TestCase):
         self.assertNotIn("Weighted jackknife", summary["progress"]["Exercise"].tolist())
 
     def test_seated_curl_names_are_one_exercise(self):
-        log = make_log([
-            ("06/10/2026", "Lower B", "Seated leg curl", 68, 10, 1, "ToTheLimitGym"),
-            ("13/10/2026", "Lower B", "Leg curl assis", 68, 12, 1, "ToTheLimitGym"),
-        ])
+        log = make_log(
+            [
+                ("06/10/2026", "Lower B", "Seated leg curl", 68, 10, 1, "ToTheLimitGym"),
+                ("13/10/2026", "Lower B", "Leg curl assis", 68, 12, 1, "ToTheLimitGym"),
+            ]
+        )
         progress = tm.weekly_training_summary(log, "2026-10-12")["progress"]
         self.assertEqual(progress["Exercise"].tolist(), ["Leg curl assis"])
         self.assertEqual(progress["Status"].tolist(), ["up"])
