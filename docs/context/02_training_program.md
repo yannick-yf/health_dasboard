@@ -47,14 +47,22 @@ Draft sessions (TTL):
   tucked elbows to lats (Vasconcelos 2023, EMG). Upper C at TTL then needs a lat-focused row instead
   of a second T-bar (e.g. Iso-Lateral Row). **Settled Dec 8 by Yannick: the Iso-Lateral Row stays
   as before (overhand, elbows wide)**, same history, goal = beat 45 kg.
+  **Comparability (Dec 9):** in v3 the bench comes after dips (in v2 it came 3rd with no pressing
+  before it, dips after), so v3 bench loads start lower: new baseline 60-62.5 kg, don't compare 1:1
+  with v2 bench numbers. Same for the T-bar now on the widest handles.
 - **Upper B — shoulders/arms (24 sets, ~55 min) — VALIDATED by Yannick, Dec 8 (his choices):**
   **Smith machine seated shoulder press** 3×8-12 (RIR 1, 2:00; his pick from the trip, new
   baseline, logged as plates only, bar not counted, one setup per gym; **HS shoulder press = TTL
   alternative, one or the other**, not a second press) → cable lateral raise 5×12-15 (RIR 1, 1:30)
-  → rear-delt machine 4×12-15 (RIR 1, 1:30; start ~54 kg) → **superset incline DB curl 3×10 + rope
+  → **rear delts 4 sets at TTL: rear-delt cable fly 2×12-15 (double pulley, logged kg per side) then
+  rear-delt machine 2×12-15** (RIR 1, 1:30; Yannick, Dec 11: if one is taken, all 4 sets on the other)
+  → **superset incline DB curl 3×10 + rope
   pushdown 3×10-12** (RIR 1-2, 1:30 after each pair; what he already did on the trip and at TTL) →
   HS triceps extension 3×8-12 (RIR 1-2, 1:30) → preacher curl 3×10 (RIR 1-2, 1:30). Basic Fit:
-  Smith there, rear-delt cable fly, overhead cable triceps instead of HS triceps, preacher machine.
+  Smith there, rear-delt cable fly ×4, overhead cable triceps instead of HS triceps, preacher machine.
+  **TTL Smith bar = 13.6 kg (30 lb)**, not counted: log plates only (10 kg each side = 20); real
+  load = logged + 13.6. **Rope pushdown at TTL: Dec 11 strict form 30 kg = new baseline**; the
+  Oct-Nov 46-50 kg sets were probably another cable station, not comparable.
   Short day: superset HS triceps + preacher rather than dropping the preacher. Removed: standing
   OHP (stuck at 40 kg since Sep 30, RIR 0; stays the swap-in and the home press), reverse curl
   (not done since Oct 14), shrug (Lower B only).
@@ -72,7 +80,14 @@ Draft sessions (TTL):
   jackknife at TTL, slow leg raise. Bulgarian after hack + leg extension = lower loads than its
   Lower A history (new baseline, 1 DB fits that).
 - **Upper C — chest/back piece + shoulders/traps/arms (29 sets, ~64 min) — VALIDATED by Yannick,
-  Dec 8:** Iso-Lateral Row (HS) **as before: overhand, elbows wide, same history, beat 45 kg**
+  Dec 8.** **Dec 15 change (Yannick, tracker v2.10): the opener is now a vertical pull, 3×8-12 (RIR
+  1-2, 2:00): TTL = Iso-Lateral Front Lat Pulldown (HS) (same history, Nov 9 35/arm ×12/10), Basic
+  Fit = lat pulldown, close neutral grip (own history `close-pulldown-bf`, "Tirage vertical prise
+  serrée neutre").** Why: lats had 5 direct sets/week, all in Upper A, while Upper C already
+  stacked upper-back work (face pull + upright row) and Basic Fit would have repeated the wide
+  cable row twice a week. Now vertical pulls 8 sets over 2 days; wide rows 3 (T-bar / BF wide
+  cable row, Upper A). Swaps: front pulldown → pulldown or Iso row; close-grip → pulldown or wide
+  cable row. Was (Dec 8): Iso-Lateral Row (HS) **as before: overhand, elbows wide, same history, beat 45 kg**
   (Yannick, Dec 8: not the neutral/tucked variant proposed) 3×10-12 (RIR 1-2, 2:00) → incline DB press 3×8-10 (RIR 1-2, 2:00) → cable lateral
   raise 3×12-15 (RIR 1, 1:30) → face pull 3×12-15 (RIR 1, 1:30; rear delts + mid traps) → **cable
   upright row, wide grip** (rope or wide bar, to lower chest, elbows no higher than shoulders; swap
@@ -81,8 +96,8 @@ Draft sessions (TTL):
   he wants to check his overhead technique) → **hammer curl** 3×10-12 (RIR 1, 1:30) → **DB wrist
   curl** 3×12-20 (RIR 1, 1:00). Laterals, face pull and upright row share one cable station.
   **First 2 weeks: arm exercises at 2 sets** (23 sets, ~53 min). Hammer + wrist curl can be
-  supersetted (~61 min). Basic Fit: wide-grip cable row instead of the Iso row,
-  face-pull cable, same arm block. Removed vs the old Upper C: Iso-Lateral Front Lat Pulldown, DB
+  supersetted (~61 min). Basic Fit: close neutral-grip lat pulldown (Dec 15; was the wide-grip cable row),
+  face-pull cable, same arm block. Removed vs the old Upper C (Dec 8; front lat pulldown back Dec 15): DB
   fly, cable pullover (swap-in), T-bar and pec fly (moved to Upper A); preacher stays in Upper B.
 
 Weekly hard sets (Dec 8 final; direct / with half credit for helper sets, Pelland 2024 counting) vs
@@ -122,6 +137,28 @@ exported exercise name also comes from key + equipment, so `training_log.csv` st
   `uprightRow` ("Upright row poulie"), `wristCurl` ("Wrist curl haltères"), `stiffLeg` (own key,
   kg per DB, "Soulevé de terre jambes tendues haltères"); dumbbell and Flame lateral history
   untouched. Iso-Lateral Row reuses `isoRow` (same history).
+  **Tracker v2.6 (Dec 11):** Upper B v3 at TTL splits rear delts into `rearCable` ("Rear-delt cable
+  fly - TTL (kg per side)", exports "Rear delt cable fly") 2 sets + `rearDelt` machine 2 sets; Basic
+  Fit keeps rear-delt cable fly ×4. Sep 30 and Oct 7 TTL "cable fly" archive records are shown as
+  the machine (they were 40-54 kg machine sets). Dec 11's two 3.75 kg sets stay under the machine
+  on the phone (CSV is split); the machine row shows them once as "last time".
+  **Tracker v2.7 (Dec 14):** "Equipment unavailable" on the pec fly machine now offers the dumbbell
+  fly (`fly`, own free-weight history, exports "Écarté haltère pec"), and vice versa; in v2 Upper C,
+  where both exist, the swap isn't offered. Reason: the TTL machine was taken on Dec 9 and Dec 14.
+  Dec 14's 20×8 dumbbell set stays under the machine on the phone (CSV relabelled), so the machine
+  row shows it once as "last time"; the machine baseline is 40×12 (Dec 9).
+  **Tracker v2.8 (Dec 14, bug fix found reviewing v2.7):** swaps ("Equipment unavailable" → Use …,
+  custom exercise) and skips used to stick to every later workout of that session and gym until
+  "Original exercise" was tapped (the phone still holds a v2 Lower A TTL belt → back squat swap).
+  Now saving a workout clears its own swaps and skips, so the next one opens on the planned
+  exercises; other workouts' swaps are untouched (that old v2 one clears the next time a v2 Lower A
+  at TTL is saved).
+  **Tracker v2.9 (Dec 15):** "Equipment unavailable" on the DB stiff-leg deadlift offers the lying
+  leg curl (then RDL). Display-only corrections (`savedCorrections` for phone-saved sets +
+  `archiveCorrections` for imported copies) show Dec 14's pec-fly-slot set under the dumbbell fly
+  and Dec 15's stiff-leg-slot sets (lying leg curl 32×18, 46×8) under the TTL lying curl, so the
+  machine pec fly reads Dec 9 40×12 and the stiff-leg Dec 10 15×10 ×3 at every gym again; saved
+  data and exports unchanged (CSV relabelled on the Mac).
 - Cable laterals: add cable setups (TTL, Basic Fit) under the `lateral` key, with their own history
   and their own exported name. Today every non-Flame lateral exports as "Élévations latérales",
   the same name as the dumbbell laterals, so the CSV would mix cable and dumbbell loads and fake

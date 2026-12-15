@@ -1,7 +1,9 @@
 """Current Watch-Adaptive Deficit Protocol settings and arithmetic."""
 
 BMR_BASE_KCAL = 2000
-CURRENT_DEFICIT_KCAL = 200
+# Dec 9 2026: maintenance (Deficit 0) until after Christmas, then the conservative bulk ramp.
+# Was 200 from Oct 22 2026.
+CURRENT_DEFICIT_KCAL = 0
 
 
 def intake_target(move_kcal: float, deficit_kcal: float = CURRENT_DEFICIT_KCAL) -> float:

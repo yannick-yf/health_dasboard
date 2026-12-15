@@ -1010,8 +1010,8 @@ date,session,exercise_order,exercise,target,set_number,weight,reps,rir,note
 07/10/2026,Upper B,3,Élévations latérales machine (Flame Sport 3PLX) (optionnel),4×10-15,1,2.5,10,1,"[ToTheLimitGym] ToTheLimitGym alternative to Élévations latérales — use one version, not both; controlled eccentric, no shrug"
 07/10/2026,Upper B,3,Élévations latérales machine (Flame Sport 3PLX) (optionnel),4×10-15,2,2.5,9,1,"[ToTheLimitGym] ToTheLimitGym alternative to Élévations latérales — use one version, not both; controlled eccentric, no shrug"
 07/10/2026,Upper B,3,Élévations latérales machine (Flame Sport 3PLX) (optionnel),4×10-15,3,0,20,3,"[ToTheLimitGym] ToTheLimitGym alternative to Élévations latérales — use one version, not both; controlled eccentric, no shrug"
-07/10/2026,Upper B,4,Rear delt cable fly,3×12-15,1,54,10,1,[ToTheLimitGym]
-07/10/2026,Upper B,4,Rear delt cable fly,3×12-15,2,54,9,0,[ToTheLimitGym]
+07/10/2026,Upper B,4,Rear delt machine,3×12-15,1,54,10,1,[ToTheLimitGym] Relabelled Dec 11 from Rear delt cable fly: 54 kg is the machine (Yannick)
+07/10/2026,Upper B,4,Rear delt machine,3×12-15,2,54,9,0,[ToTheLimitGym] Relabelled Dec 11 from Rear delt cable fly: 54 kg is the machine (Yannick)
 07/10/2026,Upper B,5,Curl incliné haltères,4×10,1,12.5,10,1,[ToTheLimitGym]
 07/10/2026,Upper B,5,Curl incliné haltères,4×10,2,12.5,9,1,[ToTheLimitGym]
 07/10/2026,Upper B,5,Curl incliné haltères,4×10,3,12.5,8,1,[ToTheLimitGym]
@@ -1389,3 +1389,96 @@ date,session,exercise_order,exercise,target,set_number,weight,reps,rir,note
 11/11/2026,Lower B,3,Leg extension,3x10-15,3,89,8,1,[ToTheLimitGym]
 11/11/2026,Lower B,4,Ab bench crunch,4x10-15,1,20,12,2,[ToTheLimitGym]
 11/11/2026,Lower B,4,Ab bench crunch,4x10-15,2,20,12,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,1,70,10,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,2,70,8,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,3,60,10,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,4,60,10,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,2,Dips (lestés ou BW),3x8-10,1,15,5,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,2,Dips (lestés ou BW),3x8-10,2,15,4,0,[ToTheLimitGym]
+09/12/2026,Upper A v3,2,Dips (lestés ou BW),3x8-10,3,5,8,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,3,T-bar row (optionnel),3x10-12,1,20,12,3,[ToTheLimitGym]
+09/12/2026,Upper A v3,3,T-bar row (optionnel),3x10-12,2,20,12,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,3,T-bar row (optionnel),3x10-12,3,20,10,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,4,Développé couché barre,3x5-8,1,60,5,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,4,Développé couché barre,3x5-8,2,60,5,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,4,Développé couché barre,3x5-8,3,40,16,3,[ToTheLimitGym]
+09/12/2026,Upper A v3,5,Élévations latérales poulie,3x12-15,1,2.5,17,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,5,Élévations latérales poulie,3x12-15,2,2.5,12,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,5,Élévations latérales poulie,3x12-15,3,2.5,13,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,6,Tirage vertical unilatéral,2x10,1,50,12,2,[ToTheLimitGym]
+09/12/2026,Upper A v3,6,Tirage vertical unilatéral,2x10,2,50,10,1,[ToTheLimitGym]
+09/12/2026,Upper A v3,7,Pec fly machine,2x10-12,1,40,12,2,[ToTheLimitGym] 1 serie Avec haltère car machine prise 15kg-12 rep durée totale de la séance 68 minutees
+09/12/2026,Upper A v3,8,Écarté haltère pec,2x10-12,1,15,12,,"[ToTheLimitGym] Pec fly slot set 2 with dumbbells (machine taken), from the workout note"
+10/12/2026,Lower B v3,1,Hack squat,4x8-12,1,60,5,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,1,Hack squat,4x8-12,2,60,5,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,1,Hack squat,4x8-12,3,60,5,1,[ToTheLimitGym]
+10/12/2026,Lower B v3,1,Hack squat,4x8-12,4,60,5,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,2,Leg curl assis,4x10-12,1,68,10,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,2,Leg curl assis,4x10-12,2,61,10,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,2,Leg curl assis,4x10-12,3,61,10,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,2,Leg curl assis,4x10-12,4,61,10,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,3,Leg extension,3x10-15,1,77.5,12,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,3,Leg extension,3x10-15,2,77.5,12,1,[ToTheLimitGym]
+10/12/2026,Lower B v3,3,Leg extension,3x10-15,3,77.5,10,2,[ToTheLimitGym]
+10/12/2026,Lower B v3,4,Soulevé de terre jambes tendues haltères,3x8-12,1,15,10,3,[ToTheLimitGym] 2 dumbelle each 15kg
+10/12/2026,Lower B v3,4,Soulevé de terre jambes tendues haltères,3x8-12,2,15,10,2,[ToTheLimitGym] 2 dumbelle each 15kg
+10/12/2026,Lower B v3,4,Soulevé de terre jambes tendues haltères,3x8-12,3,15,10,3,[ToTheLimitGym] 2 dumbelle each 15kg
+10/12/2026,Lower B v3,5,Ab bench crunch,3x10-15,1,15,12,3,[ToTheLimitGym]
+10/12/2026,Lower B v3,5,Ab bench crunch,3x10-15,2,15,12,2,[ToTheLimitGym]
+11/12/2026,Upper B v3,1,Smith shoulder press,3x8-12,1,20,7,1,"[ToTheLimitGym] Start weight at 13,6kg. We then need to deduct from the weight I will input 30lbs/13,6kg - 20kg = 10kg de chaque côté"
+11/12/2026,Upper B v3,1,Smith shoulder press,3x8-12,2,20,7,1,"[ToTheLimitGym] Start weight at 13,6kg. We then need to deduct from the weight I will input 30lbs/13,6kg - 20kg = 10kg de chaque côté"
+11/12/2026,Upper B v3,1,Smith shoulder press,3x8-12,3,20,6,1,"[ToTheLimitGym] Start weight at 13,6kg. We then need to deduct from the weight I will input 30lbs/13,6kg - 20kg = 10kg de chaque côté"
+11/12/2026,Upper B v3,2,Élévations latérales poulie,5x12-15,1,2.5,17,2,[ToTheLimitGym]
+11/12/2026,Upper B v3,2,Élévations latérales poulie,5x12-15,2,2.5,17,2,[ToTheLimitGym]
+11/12/2026,Upper B v3,2,Élévations latérales poulie,5x12-15,3,2.5,15,1,[ToTheLimitGym]
+11/12/2026,Upper B v3,2,Élévations latérales poulie,5x12-15,4,2.5,15,1,[ToTheLimitGym]
+11/12/2026,Upper B v3,3,Rear delt cable fly,2x12-15,1,3.75,14,1,"[ToTheLimitGym] Double pulley, 3.75 kg each side (logged under the machine in the app; split Dec 11)"
+11/12/2026,Upper B v3,3,Rear delt cable fly,2x12-15,2,3.75,12,1,"[ToTheLimitGym] Double pulley, 3.75 kg each side (logged under the machine in the app; split Dec 11)"
+11/12/2026,Upper B v3,4,Rear delt machine,2x12-15,1,56.5,7,0,[ToTheLimitGym] After 2 cable-fly sets (pre-fatigued)
+11/12/2026,Upper B v3,4,Rear delt machine,2x12-15,2,47,10,2,[ToTheLimitGym] After 2 cable-fly sets (pre-fatigued)
+11/12/2026,Upper B v3,5,Curl incliné haltères,3x10,1,12.5,10,1,[ToTheLimitGym] Last three set with shoulder support so I cannot cheat on the mouvement
+11/12/2026,Upper B v3,5,Curl incliné haltères,3x10,2,12.5,8,1,[ToTheLimitGym] Last three set with shoulder support so I cannot cheat on the mouvement
+11/12/2026,Upper B v3,5,Curl incliné haltères,3x10,3,12.5,8,1,[ToTheLimitGym] Last three set with shoulder support so I cannot cheat on the mouvement
+11/12/2026,Upper B v3,5,Curl incliné haltères,3x10,4,12.5,7,1,[ToTheLimitGym] Last three set with shoulder support so I cannot cheat on the mouvement
+11/12/2026,Upper B v3,6,Triceps Extension machine (HS) (optionnel),3x8-12,1,53,8,1,[ToTheLimitGym]
+11/12/2026,Upper B v3,6,Triceps Extension machine (HS) (optionnel),3x8-12,2,53,7,1,[ToTheLimitGym]
+11/12/2026,Upper B v3,6,Triceps Extension machine (HS) (optionnel),3x8-12,3,53,6,1,[ToTheLimitGym]
+11/12/2026,Upper B v3,7,Preacher curl,3x10,1,12.5,12,2,[ToTheLimitGym]
+11/12/2026,Upper B v3,7,Preacher curl,3x10,2,12.5,10,1,[ToTheLimitGym]
+11/12/2026,Upper B v3,7,Preacher curl,3x10,3,12.5,8,0,[ToTheLimitGym]
+11/12/2026,Upper B v3,8,Rope triceps pushdown,3x10-12,1,30,15,2,"[ToTheLimitGym] Strict form, new baseline; the Oct-Nov 46-50 kg sets were probably another cable station (not comparable)"
+11/12/2026,Upper B v3,8,Rope triceps pushdown,3x10-12,2,30,12,1,"[ToTheLimitGym] Strict form, new baseline; the Oct-Nov 46-50 kg sets were probably another cable station (not comparable)"
+11/12/2026,Upper B v3,8,Rope triceps pushdown,3x10-12,3,30,12,1,"[ToTheLimitGym] Strict form, new baseline; the Oct-Nov 46-50 kg sets were probably another cable station (not comparable)"
+11/12/2026,Upper B v3,8,Rope triceps pushdown,3x10-12,4,30,12,1,"[ToTheLimitGym] Strict form, new baseline; the Oct-Nov 46-50 kg sets were probably another cable station (not comparable)"
+14/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,1,65,12,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,2,65,9,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,1,Tirage vertical prise large,3x8-10,3,65,8,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,2,Dips (lestés ou BW),3x8-10,1,10,8,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,2,Dips (lestés ou BW),3x8-10,2,10,7,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,2,Dips (lestés ou BW),3x8-10,3,10,7,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,3,T-bar row (optionnel),3x10-12,1,25,10,2,[ToTheLimitGym]
+14/12/2026,Upper A v3,3,T-bar row (optionnel),3x10-12,2,25,10,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,3,T-bar row (optionnel),3x10-12,3,25,10,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,4,Développé couché barre,3x5-8,1,60,5,2,[ToTheLimitGym]
+14/12/2026,Upper A v3,4,Développé couché barre,3x5-8,2,60,5,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,4,Développé couché barre,3x5-8,3,60,5,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,5,Élévations latérales poulie,3x12-15,1,5,6,2,[ToTheLimitGym]
+14/12/2026,Upper A v3,5,Élévations latérales poulie,3x12-15,2,2.5,17,2,[ToTheLimitGym]
+14/12/2026,Upper A v3,5,Élévations latérales poulie,3x12-15,3,2.5,15,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,6,Tirage vertical unilatéral,2x10,1,50,12,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,6,Tirage vertical unilatéral,2x10,2,50,10,1,[ToTheLimitGym]
+14/12/2026,Upper A v3,7,Écarté haltère pec,2x10-12,1,20,8,1,[ToTheLimitGym] Pec fly slot with dumbbells (machine taken); logged in the app as Pec fly machine
+15/12/2026,Lower B v3,1,Hack squat,4x8-12,1,60,8,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,1,Hack squat,4x8-12,2,60,8,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,1,Hack squat,4x8-12,3,60,8,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,1,Hack squat,4x8-12,4,60,8,1,[ToTheLimitGym]
+15/12/2026,Lower B v3,2,Leg curl assis,4x10-12,1,63.5,11,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,2,Leg curl assis,4x10-12,2,63.5,11,1,[ToTheLimitGym]
+15/12/2026,Lower B v3,2,Leg curl assis,4x10-12,3,63.5,8,1,[ToTheLimitGym]
+15/12/2026,Lower B v3,3,Leg extension,3x10-15,1,80,10,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,3,Leg extension,3x10-15,2,80,10,1,[ToTheLimitGym]
+15/12/2026,Lower B v3,3,Leg extension,3x10-15,3,80,8,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,4,Bulgarian split squat,3x8-12 / leg,1,22.5,12,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,4,Bulgarian split squat,3x8-12 / leg,2,22.5,12,2,[ToTheLimitGym]
+15/12/2026,Lower B v3,5,Leg curl allongé,3x8-12,1,32,18,3,[ToTheLimitGym] Lying leg curl (Hammer Strength) in the stiff-leg slot; logged in the app as DB stiff-leg deadlift (no swap existed)
+15/12/2026,Lower B v3,5,Leg curl allongé,3x8-12,2,46,8,2,[ToTheLimitGym] Lying leg curl (Hammer Strength) in the stiff-leg slot; logged in the app as DB stiff-leg deadlift (no swap existed)

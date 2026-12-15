@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Main lifts · Dec 15 2026</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --surface-1: #ffffff;
+  --page: #f9f9f9;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e7e7e7;
+  --axis: #c2c2c2;
+  --border: rgba(11, 11, 11, 0.10);
+  --band: rgba(11, 11, 11, 0.045);
+  --series-1: #257de0;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --surface-1: #191919;
+    --page: #0b0b0b;
+    --text-primary: #efefef;
+    --text-secondary: #9c9c9c;
+    --grid: #303030;
+    --axis: #474747;
+    --border: rgba(255, 255, 255, 0.10);
+    --band: rgba(255, 255, 255, 0.06);
+    --series-1: #338ced;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --surface-1: #191919;
+  --page: #0b0b0b;
+  --text-primary: #efefef;
+  --text-secondary: #9c9c9c;
+  --grid: #303030;
+  --axis: #474747;
+  --border: rgba(255, 255, 255, 0.10);
+  --band: rgba(255, 255, 255, 0.06);
+  --series-1: #338ced;
+}
+body { margin: 0; }
+.viz-root {
+  min-height: 100vh; background: var(--page); color: var(--text-primary);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; line-height: 1.45;
+  padding: 28px 20px 48px; box-sizing: border-box;
+}
+.wrap { max-width: 1080px; margin: 0 auto; }
+h1 { font-size: 22px; margin: 0 0 4px; font-weight: 600; }
+h2 { font-size: 16px; margin: 0 0 2px; font-weight: 600; }
+.sub { color: var(--text-secondary); margin: 0 0 14px; }
+.findings { margin: 0 0 22px; padding-left: 18px; }
+.findings li { margin-bottom: 4px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 12px; margin-bottom: 18px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg:focus { outline: none; }
+svg:focus-visible { outline: 2px solid var(--series-1); outline-offset: 4px; border-radius: 6px; }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 18px; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .grid { grid-template-columns: 1fr; } }
+.panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.panel-name { font-weight: 600; font-size: 13px; }
+.panel-gap { font-weight: 600; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.panel-meta, .panel-note { color: var(--text-secondary); font-size: 12px; margin: 1px 0 0; }
+.panel-meta { min-height: 2.9em; }
+.panel-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tick { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+.label { fill: var(--text-primary); font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.event { fill: var(--text-secondary); font-size: 11px; }
+#tip {
+  position: fixed; pointer-events: none; z-index: 10; display: none;
+  background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+  border-radius: 8px; padding: 8px 10px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); font-size: 12px; min-width: 150px;
+}
+#tip .v { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+#tip .row { display: flex; align-items: center; gap: 6px; }
+#tip .key { width: 12px; height: 2px; background: var(--series-1); border-radius: 1px; flex: none; }
+#tip .s { color: var(--text-secondary); }
+details { margin-top: 6px; }
+summary { cursor: pointer; color: var(--text-secondary); padding: 6px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin-top: 8px; }
+th, td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--grid); }
+th { color: var(--text-secondary); font-weight: 600; }
+td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.foot { color: var(--text-secondary); font-size: 12px; margin-top: 18px; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <h1>Main lifts: how strong am I, session by session?</h1>
+  <p class="sub">Estimated 1-rep max (e1RM) of the best set each session · Jul 19 → Dec 14, 2026 · built Dec 15, 2026 from data/training_log.csv</p>
+  <ul class="findings">
+    <li><strong>During the cut (Jul → early Nov), most lifts reached a new best:</strong> OHP +26%, incline curl +22%, dips +11%, wide pulldown +10%, single-arm pulldown +8%.</li>
+    <li><strong>Chest pressing held but didn't grow:</strong> bench was flat from Sep 10 (81 → 82 kg e1RM) and incline DB press from its Aug 14 best.</li>
+    <li><strong>Since the 5-week trip, every lift is below its best,</strong> mostly 6–14%, after only 1–2 sessions back. Hack squat (−29%) was light by choice.</li>
+  </ul>
+
+  <section class="card" aria-labelledby="bench-title">
+    <h2 id="bench-title">Bench press: estimated 1RM per session (kg)</h2>
+    <p class="sub">Unassisted sessions only (from Sep 10). The line breaks over the trip. Hover, or focus and use ← →, for each session's best set.</p>
+    <div id="bench"></div>
+  </section>
+
+  <section class="card" aria-labelledby="multi-title">
+    <h2 id="multi-title">Main lifts: e1RM as % of each lift's best before the trip</h2>
+    <p class="sub">100% = that lift's best before Nov 16. Same scale in every panel, so drops compare across lifts. Shaded = trip (Nov 16 → Dec 5).</p>
+    <div class="grid" id="multiples"></div>
+    <details>
+      <summary>Table view: every session</summary>
+      <table id="table"><thead><tr><th>Lift</th><th>Date</th><th>Best set</th><th class="n">e1RM</th><th class="n">% of pre-trip best</th></tr></thead><tbody></tbody></table>
+    </details>
+  </section>
+
+  <p class="foot">Method: Epley e1RM = load × (1 + reps / 30) on the best set of each session, using the dashboard's comparison rules (frontend/utils/training_metrics.py): barbell and dumbbell lifts compare across gyms, machines and cables only within one gym (TTL here), bench only from the unassisted baseline (Sep 10), dips include bodyweight from health_data.csv. Gaps are the latest session vs the best before the trip.</p>
+</div>
+<div id="tip" role="status" aria-live="polite"></div>
+</div>
+<script>
+const DATA = {"tripStart": "2026-11-16", "tripEnd": "2026-12-05", "lifts": [{"label": "Bench press", "note": "Unassisted from Sep 10. Since Dec 9 it comes after dips (v3).", "bestE1rm": 81.7, "bestTop": "70 kg × 5", "bestDate": "2026-11-05", "lastTop": "60 kg × 5", "lastDate": "2026-12-14", "gap": -14.3, "points": [{"date": "2026-09-10", "e1rm": 81.0, "pct": 99.2, "top": "67.5 kg × 6"}, {"date": "2026-09-19", "e1rm": 81.0, "pct": 99.2, "top": "67.5 kg × 6"}, {"date": "2026-09-28", "e1rm": 76.5, "pct": 93.7, "top": "67.5 kg × 4"}, {"date": "2026-10-05", "e1rm": 75.8, "pct": 92.9, "top": "65 kg × 5"}, {"date": "2026-10-12", "e1rm": 78.0, "pct": 95.5, "top": "65 kg × 6"}, {"date": "2026-10-22", "e1rm": 80.2, "pct": 98.2, "top": "65 kg × 7"}, {"date": "2026-10-30", "e1rm": 78.8, "pct": 96.4, "top": "67.5 kg × 5"}, {"date": "2026-11-05", "e1rm": 81.7, "pct": 100.0, "top": "70 kg × 5"}, {"date": "2026-12-09", "e1rm": 70.0, "pct": 85.7, "top": "60 kg × 5"}, {"date": "2026-12-14", "e1rm": 70.0, "pct": 85.7, "top": "60 kg × 5"}]}, {"label": "Dips", "note": "Bodyweight included. 2nd exercise in v3 (was after bench).", "bestE1rm": 107.3, "bestTop": "12.5 kg × 8", "bestDate": "2026-10-22", "lastTop": "10 kg × 8", "lastDate": "2026-12-14", "gap": -5.7, "points": [{"date": "2026-07-19", "e1rm": 96.3, "pct": 89.8, "top": "0 kg × 9"}, {"date": "2026-07-26", "e1rm": 104.2, "pct": 97.1, "top": "0 kg × 12"}, {"date": "2026-08-02", "e1rm": 104.9, "pct": 97.8, "top": "0 kg × 13"}, {"date": "2026-08-09", "e1rm": 101.8, "pct": 94.9, "top": "5 kg × 9"}, {"date": "2026-08-18", "e1rm": 103.7, "pct": 96.7, "top": "5 kg × 10"}, {"date": "2026-08-27", "e1rm": 101.5, "pct": 94.6, "top": "7.5 kg × 8"}, {"date": "2026-09-03", "e1rm": 104.9, "pct": 97.8, "top": "7.5 kg × 9"}, {"date": "2026-09-10", "e1rm": 101.9, "pct": 95.0, "top": "10 kg × 7"}, {"date": "2026-09-19", "e1rm": 105.3, "pct": 98.1, "top": "10 kg × 8"}, {"date": "2026-09-28", "e1rm": 106.5, "pct": 99.2, "top": "10 kg × 9"}, {"date": "2026-10-05", "e1rm": 101.4, "pct": 94.5, "top": "10 kg × 7"}, {"date": "2026-10-12", "e1rm": 103.9, "pct": 96.8, "top": "10 kg × 8"}, {"date": "2026-10-22", "e1rm": 107.3, "pct": 100.0, "top": "12.5 kg × 8"}, {"date": "2026-10-30", "e1rm": 104.5, "pct": 97.4, "top": "15 kg × 6"}, {"date": "2026-11-05", "e1rm": 106.7, "pct": 99.4, "top": "15 kg × 7"}, {"date": "2026-12-09", "e1rm": 100.6, "pct": 93.7, "top": "15 kg × 5"}, {"date": "2026-12-14", "e1rm": 101.2, "pct": 94.3, "top": "10 kg × 8"}]}, {"label": "Wide pulldown", "note": "ToTheLimit machine only (other gyms not comparable).", "bestE1rm": 98.0, "bestTop": "70 kg × 12", "bestDate": "2026-10-30", "lastTop": "65 kg × 12", "lastDate": "2026-12-14", "gap": -7.1, "points": [{"date": "2026-09-28", "e1rm": 88.7, "pct": 90.5, "top": "70 kg × 8"}, {"date": "2026-10-05", "e1rm": 91.0, "pct": 92.9, "top": "70 kg × 9"}, {"date": "2026-10-12", "e1rm": 95.7, "pct": 97.6, "top": "70 kg × 11"}, {"date": "2026-10-22", "e1rm": 95.7, "pct": 97.6, "top": "70 kg × 11"}, {"date": "2026-10-30", "e1rm": 98.0, "pct": 100.0, "top": "70 kg × 12"}, {"date": "2026-11-05", "e1rm": 98.0, "pct": 100.0, "top": "70 kg × 12"}, {"date": "2026-12-09", "e1rm": 93.3, "pct": 95.2, "top": "70 kg × 10"}, {"date": "2026-12-14", "e1rm": 91.0, "pct": 92.9, "top": "65 kg × 12"}]}, {"label": "Single-arm pulldown", "note": "ToTheLimit cable only (other gyms not comparable).", "bestE1rm": 80.3, "bestTop": "56 kg × 13", "bestDate": "2026-11-05", "lastTop": "50 kg × 12", "lastDate": "2026-12-14", "gap": -12.8, "points": [{"date": "2026-09-28", "e1rm": 74.7, "pct": 93.0, "top": "56 kg × 10"}, {"date": "2026-10-05", "e1rm": 76.5, "pct": 95.3, "top": "56 kg × 11"}, {"date": "2026-10-12", "e1rm": 74.7, "pct": 93.0, "top": "56 kg × 10"}, {"date": "2026-10-22", "e1rm": 78.4, "pct": 97.7, "top": "56 kg × 12"}, {"date": "2026-10-30", "e1rm": 78.4, "pct": 97.7, "top": "56 kg × 12"}, {"date": "2026-11-05", "e1rm": 80.3, "pct": 100.0, "top": "56 kg × 13"}, {"date": "2026-12-09", "e1rm": 70.0, "pct": 87.2, "top": "50 kg × 12"}, {"date": "2026-12-14", "e1rm": 70.0, "pct": 87.2, "top": "50 kg × 12"}]}, {"label": "Incline DB curl", "note": "Dec 11 stricter form (shoulders on the bench).", "bestE1rm": 19.0, "bestTop": "15 kg × 8", "bestDate": "2026-11-10", "lastTop": "12.5 kg × 10", "lastDate": "2026-12-11", "gap": -12.3, "points": [{"date": "2026-09-01", "e1rm": 15.6, "pct": 82.1, "top": "12 kg × 9"}, {"date": "2026-09-08", "e1rm": 16.0, "pct": 84.2, "top": "12 kg × 10"}, {"date": "2026-09-15", "e1rm": 16.0, "pct": 84.2, "top": "12 kg × 10"}, {"date": "2026-09-21", "e1rm": 16.8, "pct": 88.4, "top": "12 kg × 12"}, {"date": "2026-09-25", "e1rm": 16.4, "pct": 86.3, "top": "12 kg × 11"}, {"date": "2026-09-30", "e1rm": 16.2, "pct": 85.5, "top": "12.5 kg × 9"}, {"date": "2026-10-07", "e1rm": 16.7, "pct": 87.7, "top": "12.5 kg × 10"}, {"date": "2026-10-14", "e1rm": 17.1, "pct": 89.9, "top": "12.5 kg × 11"}, {"date": "2026-10-20", "e1rm": 16.7, "pct": 87.7, "top": "12.5 kg × 10"}, {"date": "2026-10-28", "e1rm": 17.5, "pct": 92.1, "top": "12.5 kg × 12"}, {"date": "2026-11-03", "e1rm": 17.5, "pct": 92.1, "top": "12.5 kg × 12"}, {"date": "2026-11-10", "e1rm": 19.0, "pct": 100.0, "top": "15 kg × 8"}, {"date": "2026-12-11", "e1rm": 16.7, "pct": 87.7, "top": "12.5 kg × 10"}]}, {"label": "Hack squat", "note": "ToTheLimit machine. Dec 10 light by choice (jet lag, done 3rd).", "bestE1rm": 98.2, "bestTop": "77.5 kg × 8", "bestDate": "2026-11-04", "lastTop": "60 kg × 5", "lastDate": "2026-12-10", "gap": -28.7, "points": [{"date": "2026-09-29", "e1rm": 58.3, "pct": 59.4, "top": "50 kg × 5"}, {"date": "2026-10-06", "e1rm": 66.7, "pct": 67.9, "top": "50 kg × 10"}, {"date": "2026-10-13", "e1rm": 88.7, "pct": 90.3, "top": "70 kg × 8"}, {"date": "2026-10-18", "e1rm": 88.7, "pct": 90.3, "top": "70 kg × 8"}, {"date": "2026-10-27", "e1rm": 97.5, "pct": 99.3, "top": "75 kg × 9"}, {"date": "2026-11-04", "e1rm": 98.2, "pct": 100.0, "top": "77.5 kg × 8"}, {"date": "2026-11-11", "e1rm": 95.0, "pct": 96.8, "top": "75 kg × 8"}, {"date": "2026-12-10", "e1rm": 70.0, "pct": 71.3, "top": "60 kg × 5"}]}, {"label": "Incline DB press", "note": "Not trained since the trip (Upper C skipped).", "bestE1rm": 32.8, "bestTop": "24 kg × 11", "bestDate": "2026-08-14", "lastTop": "25 kg × 8", "lastDate": "2026-11-09", "gap": -3.5, "points": [{"date": "2026-07-23", "e1rm": 31.2, "pct": 95.1, "top": "24 kg × 9"}, {"date": "2026-07-29", "e1rm": 32.0, "pct": 97.6, "top": "24 kg × 10"}, {"date": "2026-08-06", "e1rm": 32.0, "pct": 97.6, "top": "24 kg × 10"}, {"date": "2026-08-14", "e1rm": 32.8, "pct": 100.0, "top": "24 kg × 11"}, {"date": "2026-08-23", "e1rm": 32.0, "pct": 97.6, "top": "24 kg × 10"}, {"date": "2026-08-30", "e1rm": 31.2, "pct": 95.1, "top": "24 kg × 9"}, {"date": "2026-09-06", "e1rm": 32.0, "pct": 97.6, "top": "24 kg × 10"}, {"date": "2026-09-14", "e1rm": 31.2, "pct": 95.1, "top": "26 kg × 6"}, {"date": "2026-09-23", "e1rm": 32.1, "pct": 97.8, "top": "26 kg × 7"}, {"date": "2026-10-02", "e1rm": 30.0, "pct": 91.5, "top": "25 kg × 6"}, {"date": "2026-10-09", "e1rm": 31.7, "pct": 96.5, "top": "25 kg × 8"}, {"date": "2026-10-16", "e1rm": 30.3, "pct": 92.5, "top": "26 kg × 5"}, {"date": "2026-10-19", "e1rm": 31.7, "pct": 96.5, "top": "25 kg × 8"}, {"date": "2026-10-26", "e1rm": 32.5, "pct": 99.1, "top": "25 kg × 9"}, {"date": "2026-11-02", "e1rm": 31.7, "pct": 96.5, "top": "25 kg × 8"}, {"date": "2026-11-09", "e1rm": 31.7, "pct": 96.5, "top": "25 kg × 8"}]}, {"label": "Standing OHP", "note": "Left the program in v3 (Smith press now).", "bestE1rm": 48.0, "bestTop": "40 kg × 6", "bestDate": "2026-10-14", "lastTop": "40 kg × 5", "lastDate": "2026-11-10", "gap": -2.8, "points": [{"date": "2026-07-21", "e1rm": 38.0, "pct": 79.2, "top": "30 kg × 8"}, {"date": "2026-07-31", "e1rm": 39.9, "pct": 83.1, "top": "31.5 kg × 8"}, {"date": "2026-08-04", "e1rm": 39.9, "pct": 83.1, "top": "31.5 kg × 8"}, {"date": "2026-08-11", "e1rm": 41.2, "pct": 85.8, "top": "32.5 kg × 8"}, {"date": "2026-08-24", "e1rm": 42.0, "pct": 87.5, "top": "35 kg × 6"}, {"date": "2026-09-01", "e1rm": 44.3, "pct": 92.4, "top": "35 kg × 8"}, {"date": "2026-09-08", "e1rm": 45.0, "pct": 93.8, "top": "37.5 kg × 6"}, {"date": "2026-09-15", "e1rm": 45.0, "pct": 93.8, "top": "37.5 kg × 6"}, {"date": "2026-09-25", "e1rm": 46.2, "pct": 96.4, "top": "37.5 kg × 7"}, {"date": "2026-09-30", "e1rm": 45.3, "pct": 94.4, "top": "40 kg × 4"}, {"date": "2026-10-07", "e1rm": 46.7, "pct": 97.2, "top": "40 kg × 5"}, {"date": "2026-10-14", "e1rm": 48.0, "pct": 100.0, "top": "40 kg × 6"}, {"date": "2026-10-20", "e1rm": 48.0, "pct": 100.0, "top": "40 kg × 6"}, {"date": "2026-10-28", "e1rm": 45.3, "pct": 94.4, "top": "40 kg × 4"}, {"date": "2026-11-03", "e1rm": 46.7, "pct": 97.2, "top": "40 kg × 5"}, {"date": "2026-11-10", "e1rm": 46.7, "pct": 97.2, "top": "40 kg × 5"}]}]};
+const NS = 'http://www.w3.org/2000/svg';
+const DAY = 86400000;
+const parse = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const fmtDate = s => new Date(parse(s)).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const signed = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(0) + '%';
+function el(tag, attrs, parent) {
+  const node = document.createElementNS(NS, tag);
+  for (const key in attrs) node.setAttribute(key, attrs[key]);
+  if (parent) parent.appendChild(node);
+  return node;
+}
+function txt(parent, x, y, value, attrs) {
+  const node = el('text', Object.assign({ x, y }, attrs || {}), parent);
+  node.textContent = value;
+  return node;
+}
+const tip = document.getElementById('tip');
+function showTip(rows, clientX, clientY) {
+  tip.replaceChildren();
+  rows.forEach((row, index) => {
+    const line = document.createElement('div');
+    line.className = 'row';
+    if (index === 0) { const key = document.createElement('span'); key.className = 'key'; line.appendChild(key); }
+    const span = document.createElement('span');
+    span.className = row.cls;
+    span.textContent = row.text;
+    line.appendChild(span);
+    tip.appendChild(line);
+  });
+  tip.style.display = 'block';
+  const box = tip.getBoundingClientRect();
+  let left = clientX + 14, top = clientY - box.height - 12;
+  if (left + box.width > window.innerWidth - 8) left = clientX - box.width - 14;
+  if (top < 8) top = clientY + 16;
+  tip.style.left = left + 'px';
+  tip.style.top = top + 'px';
+}
+function hideTip() { tip.style.display = 'none'; }
+
+// One time-series chart: points [{t, y, row}], a shaded trip band, optional event rules,
+// line broken over the trip, crosshair + tooltip on hover and keyboard.
+function lineChart(host, o) {
+  const W = o.width, H = o.height, m = o.margin;
+  const x = t => m.left + (t - o.x0) / (o.x1 - o.x0) * (W - m.left - m.right);
+  const y = v => m.top + (1 - (v - o.y0) / (o.y1 - o.y0)) * (H - m.top - m.bottom);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img', tabindex: 0, 'aria-label': o.aria }, host);
+  // Trip band
+  const b0 = x(o.band[0]), b1 = x(o.band[1]);
+  el('rect', { x: b0, y: m.top, width: b1 - b0, height: H - m.top - m.bottom, fill: 'var(--band)' }, svg);
+  if (o.bandLabel) txt(svg, (b0 + b1) / 2, m.top - 8, o.bandLabel, { class: 'event', 'text-anchor': 'middle' });
+  // Grid + y ticks
+  for (const v of o.yTicks) {
+    el('line', { x1: m.left, x2: W - m.right, y1: y(v), y2: y(v), stroke: v === o.ref ? 'var(--axis)' : 'var(--grid)', 'stroke-width': 1 }, svg);
+    txt(svg, m.left - 6, y(v) + 4, o.yFmt(v), { class: 'tick', 'text-anchor': 'end' });
+  }
+  // Month ticks
+  const start = new Date(o.x0);
+  for (let d = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + 1, 1)); d.getTime() < o.x1; d = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1))) {
+    txt(svg, x(d.getTime()), H - m.bottom + 16, d.toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' }), { class: 'tick', 'text-anchor': 'middle' });
+  }
+  el('line', { x1: m.left, x2: W - m.right, y1: H - m.bottom, y2: H - m.bottom, stroke: 'var(--axis)', 'stroke-width': 1 }, svg);
+  // Event rules
+  for (const ev of o.events || []) {
+    const ex = x(ev.t);
+    el('line', { x1: ex, x2: ex, y1: m.top, y2: H - m.bottom, stroke: 'var(--axis)', 'stroke-width': 1 }, svg);
+    txt(svg, ex + (ev.anchor === 'end' ? -4 : 4), ev.labelY, ev.label, { class: 'event', 'text-anchor': ev.anchor || 'start' });
+  }
+  // Line segments, broken over the trip
+  const segments = [];
+  o.points.forEach((p, i) => {
+    if (i === 0 || (o.points[i - 1].t < o.band[0] && p.t >= o.band[0])) segments.push([]);
+    segments[segments.length - 1].push(p);
+  });
+  for (const seg of segments) {
+    if (seg.length < 2) continue;
+    el('path', { d: seg.map((p, i) => (i ? 'L' : 'M') + x(p.t).toFixed(1) + ',' + y(p.y).toFixed(1)).join(''), fill: 'none', stroke: 'var(--series-1)', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }, svg);
+  }
+  // Markers (selective in small panels)
+  o.points.forEach((p, i) => {
+    if (o.markAll || p.mark) el('circle', { cx: x(p.t), cy: y(p.y), r: 4, fill: 'var(--series-1)', stroke: 'var(--surface-1)', 'stroke-width': 2 }, svg);
+  });
+  // Direct labels: end value and best
+  for (const lab of o.labels || []) txt(svg, x(lab.t) + (lab.dx || 0), y(lab.y) + (lab.dy || 0), lab.text, { class: 'label', 'text-anchor': lab.anchor || 'start' });
+  // Hover layer
+  const cross = el('line', { y1: m.top, y2: H - m.bottom, stroke: 'var(--text-secondary)', 'stroke-width': 1, visibility: 'hidden' }, svg);
+  const focusDot = el('circle', { r: 5, fill: 'var(--series-1)', stroke: 'var(--surface-1)', 'stroke-width': 2, visibility: 'hidden' }, svg);
+  el('rect', { x: m.left, y: 0, width: W - m.left - m.right, height: H, fill: 'transparent' }, svg);
+  let current = -1;
+  function select(i, clientX, clientY) {
+    current = i;
+    const p = o.points[i];
+    cross.setAttribute('x1', x(p.t)); cross.setAttribute('x2', x(p.t)); cross.setAttribute('visibility', 'visible');
+    focusDot.setAttribute('cx', x(p.t)); focusDot.setAttribute('cy', y(p.y)); focusDot.setAttribute('visibility', 'visible');
+    if (clientX === undefined) {
+      const r = svg.getBoundingClientRect();
+      clientX = r.left + x(p.t) * r.width / W;
+      clientY = r.top + y(p.y) * r.height / H;
+    }
+    showTip(p.rows, clientX, clientY);
+  }
+  function clear() { current = -1; cross.setAttribute('visibility', 'hidden'); focusDot.setAttribute('visibility', 'hidden'); hideTip(); }
+  svg.addEventListener('pointermove', e => {
+    const r = svg.getBoundingClientRect();
+    const sx = (e.clientX - r.left) * W / r.width;
+    let best = 0;
+    o.points.forEach((p, i) => { if (Math.abs(x(p.t) - sx) < Math.abs(x(o.points[best].t) - sx)) best = i; });
+    select(best, e.clientX, e.clientY);
+  });
+  svg.addEventListener('pointerleave', clear);
+  svg.addEventListener('focus', () => select(o.points.length - 1));
+  svg.addEventListener('blur', clear);
+  svg.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      const next = Math.max(0, Math.min(o.points.length - 1, (current < 0 ? o.points.length - 1 : current) + (e.key === 'ArrowLeft' ? -1 : 1)));
+      select(next);
+    }
+    if (e.key === 'Escape') clear();
+  });
+  return svg;
+}
+
+const band = [parse(DATA.tripStart), parse(DATA.tripEnd)];
+
+// Chart 1: bench e1RM in kg
+const bench = DATA.lifts[0];
+const benchPts = bench.points.map(p => ({ t: parse(p.date), y: p.e1rm, rows: [
+  { text: p.e1rm.toFixed(1) + ' kg e1RM', cls: 'v' }, { text: fmtDate(p.date) + ' · best set ' + p.top, cls: 's' } ] }));
+const benchLast = benchPts[benchPts.length - 1];
+const benchBest = benchPts.find(p => p.y === bench.bestE1rm);
+lineChart(document.getElementById('bench'), {
+  width: 1000, height: 360, margin: { top: 44, right: 64, bottom: 30, left: 44 },
+  x0: parse('2026-09-01'), x1: parse('2026-12-21'), y0: 65, y1: 85, yTicks: [65, 70, 75, 80, 85], yFmt: v => String(v),
+  points: benchPts, markAll: true, band, bandLabel: 'Trip · 5 weeks off',
+  events: [
+    { t: parse('2026-09-28'), label: 'Moves to TTL', labelY: 22, anchor: 'start' },
+    { t: parse('2026-12-09'), label: 'v3: bench after dips', labelY: 12, anchor: 'end' }
+  ],
+  labels: [
+    { t: benchLast.t, y: benchLast.y, dx: 9, dy: 4, text: benchLast.y.toFixed(0) + ' kg' },
+    { t: benchBest.t, y: benchBest.y, dy: -10, anchor: 'middle', text: 'best ' + benchBest.y.toFixed(0) }
+  ],
+  aria: 'Bench press estimated 1RM per session, Sep 10 to Dec 14 2026: flat between 76 and 82 kg until Nov 5 (best 81.7), then 70 kg on Dec 9 and Dec 14 after the trip.'
+});
+
+// Chart 2: small multiples, % of pre-trip best
+const grid = document.getElementById('multiples');
+DATA.lifts.forEach((lift, index) => {
+  const cell = document.createElement('div');
+  const head = document.createElement('div'); head.className = 'panel-head';
+  const name = document.createElement('span'); name.className = 'panel-name'; name.textContent = lift.label;
+  const gap = document.createElement('span'); gap.className = 'panel-gap'; gap.textContent = signed(lift.gap) + ' vs best';
+  head.append(name, gap);
+  const meta = document.createElement('p'); meta.className = 'panel-meta';
+  meta.textContent = 'Best ' + lift.bestTop.replace(' kg', '') + ' (' + fmtDate(lift.bestDate) + ') · latest ' + lift.lastTop.replace(' kg', '') + ' (' + fmtDate(lift.lastDate) + ')';
+  const note = document.createElement('p'); note.className = 'panel-note'; note.textContent = lift.note;
+  const chart = document.createElement('div');
+  cell.append(head, chart, meta, note);
+  grid.appendChild(cell);
+  const pts = lift.points.map(p => ({ t: parse(p.date), y: p.pct, mark: parse(p.date) >= band[0] || p.date === lift.bestDate, rows: [
+    { text: p.pct.toFixed(0) + '% of best', cls: 'v' }, { text: fmtDate(p.date) + ' · ' + p.top + ' · ' + p.e1rm.toFixed(1) + ' kg e1RM', cls: 's' } ] }));
+  const last = pts[pts.length - 1];
+  lineChart(chart, {
+    width: 250, height: 150, margin: { top: 16, right: 38, bottom: 22, left: 36 },
+    x0: parse('2026-07-15'), x1: parse('2026-12-21'), y0: 55, y1: 105, yTicks: [60, 80, 100], ref: 100, yFmt: v => v + '%',
+    points: pts, band, bandLabel: index === 0 ? 'trip' : '',
+    labels: [{ t: last.t, y: last.y, dx: 8, dy: 4, text: last.y.toFixed(0) + '%' }],
+    aria: lift.label + ': best before the trip ' + lift.bestTop + ' on ' + fmtDate(lift.bestDate) + '; latest ' + lift.lastTop + ' on ' + fmtDate(lift.lastDate) + ', ' + signed(lift.gap) + ' versus that best.'
+  });
+});
+
+// Table view
+const body = document.querySelector('#table tbody');
+for (const lift of DATA.lifts) for (const p of lift.points) {
+  const tr = document.createElement('tr');
+  for (const [value, cls] of [[lift.label, ''], [fmtDate(p.date) + ' 2026', ''], [p.top, ''], [p.e1rm.toFixed(1), 'n'], [p.pct.toFixed(0) + '%', 'n']]) {
+    const td = document.createElement('td'); td.textContent = value; if (cls) td.className = cls; tr.appendChild(td);
+  }
+  body.appendChild(tr);
+}
+</script>
+</body>
+</html>

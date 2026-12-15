@@ -27,9 +27,18 @@ constraint is permanent context — see `04_profile_goals_and_style.md`).
   Working number 13%; goal (4 abs visible in normal light) ≈ 12%, ~0.7 kg of fat away. Add a neck
   measurement to run US Navy again; compare monthly photos in the same light.
 
-## Nutrition — WADP deficit: currently **200** (temporary, Oct 22–Nov 7, possibly extended: see Nov 4 schedule update; was 100 from Oct 9)
+## Nutrition — WADP deficit: currently **0 = maintenance** (Dec 9 2026, until after Christmas; was 200 from Oct 22)
 
 Full protocol in `01_nutrition_wadp.md`. Quick state:
+- **Dec 9 decision (Yannick): maintenance until after Christmas** (back from the trip, can't track
+  intake for now; tracking resumes in a few days or after Christmas). Deficit 0 (dashboard constant
+  `CURRENT_DEFICIT_KCAL` = 0). While untracked: eat normally and watch home-scale weight (7-day
+  average from Dec 9; trip weights were other scales) and waist. The Dec 6 "Deficit 100 for 1 week"
+  step is replaced by this maintenance block (a 100 kcal week over Christmas is below meal noise).
+  **When to start the bulk is decided together at a weekly review after Christmas** (not an app
+  rule). Claude's input for that review (Dec 9): no cut by default; check home-scale waist
+  (14-day average vs ~79.4 before the trip): ≤ ~80.5 → start the +100 bulk after 1-2 tracked weeks at
+  Deficit 0; ≥ ~81 (holidays added fat) → 2 weeks at Deficit 200 first, then the same ramp.
 - **Dec 6 decision (Yannick): very conservative bulk, ramped in from just before / just after
   Christmas.** The January recomp-cut is dropped. His ramp, in the WADP formula `2,000 + Move −
   Deficit`: Deficit 100 for 1 week → Deficit 0 for 1-2 weeks (length decided on the 7-day weight
