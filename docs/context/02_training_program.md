@@ -159,6 +159,12 @@ exported exercise name also comes from key + equipment, so `training_log.csv` st
   and Dec 15's stiff-leg-slot sets (lying leg curl 32×18, 46×8) under the TTL lying curl, so the
   machine pec fly reads Dec 9 40×12 and the stiff-leg Dec 10 15×10 ×3 at every gym again; saved
   data and exports unchanged (CSV relabelled on the Mac).
+  **Tracker v2.11 (Dec 18):** Upper C wrist curl gets a TTL cable setup ("Cable wrist curl - TTL",
+  kg on the stack), the default at TTL; the dumbbell wrist curl stays the Basic Fit default (switch
+  with the gear icon). The exercise is now just "Wrist curl". Cable sets export as "Wrist curl
+  poulie", dumbbell sets as "Wrist curl haltères". Dec 18's cable sets (35×7, 30×12, saved on the
+  dumbbell) show under the cable, display only (`savedCorrections` + `archiveCorrections`); CSV
+  relabelled on the Mac. 48 checks pass + real-export roundtrip (83 workouts unchanged).
 - Cable laterals: add cable setups (TTL, Basic Fit) under the `lateral` key, with their own history
   and their own exported name. Today every non-Flame lateral exports as "Élévations latérales",
   the same name as the dumbbell laterals, so the CSV would mix cable and dumbbell loads and fake
